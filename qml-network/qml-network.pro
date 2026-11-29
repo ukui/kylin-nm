@@ -70,7 +70,13 @@ TRANSLATIONS += \
     translations/ukui-shortcut-network_vi.ts \
     translations/ukui-shortcut-network_ms.ts \
     translations/ukui-shortcut-network_th.ts \
-    translations/ukui-shortcut-network_bo_CN.ts
+    translations/ukui-shortcut-network_bo_CN.ts \
+    translations/ukui-shortcut-network_id.ts \
+    translations/ukui-shortcut-network_lo.ts \
+    translations/ukui-shortcut-network_my.ts \
+    translations/ukui-shortcut-network_ar.ts \
+    translations/ukui-shortcut-network_khb_CN.ts \
+    translations/ukui-shortcut-network_ko_KP.ts
 
 
 INSTALLS += inst1 \

@@ -72,4 +72,7 @@ TRANSLATIONS += \
         translations/ky.ts \
         translations/ko_KP.ts \
         translations/khb_CN.ts \
-        translations/ar.ts
+        translations/ar.ts \
+        translations/id.ts \
+        translations/lo.ts \
+        translations/my.ts

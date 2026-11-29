@@ -92,116 +92,69 @@
 <context>
     <name>MobileHotspotWidget</name>
     <message>
-        <source>ukui control center</source>
-        <translation type="vanished">控制面板</translation>
-    </message>
-    <message>
-        <source>ukui control center desktop message</source>
-        <translation type="vanished">控制面板桌面通知</translation>
-    </message>
-    <message>
-        <location filename="../mobilehotspotwidget.cpp" line="165"/>
+        <location filename="../mobilehotspotwidget.cpp" line="169"/>
         <source>wirless switch is close or no wireless device</source>
         <translation>无线开关已关闭或不存在有热点功能的无线网卡</translation>
     </message>
     <message>
-        <source>start to close hotspot</source>
-        <translation type="vanished">开始关闭热点</translation>
-    </message>
-    <message>
-        <location filename="../mobilehotspotwidget.cpp" line="190"/>
+        <location filename="../mobilehotspotwidget.cpp" line="194"/>
         <source>hotpots name or device is invalid</source>
         <translation>热点名称或设备错误</translation>
     </message>
     <message>
-        <source>can not  create hotspot with password length less than eight!</source>
-        <translation type="vanished">不能创建密码长度小于八位的热点！</translation>
-    </message>
-    <message>
-        <source>start to open hotspot </source>
-        <translation type="vanished">开始创建热点</translation>
-    </message>
-    <message>
-        <location filename="../mobilehotspotwidget.cpp" line="644"/>
+        <location filename="../mobilehotspotwidget.cpp" line="640"/>
         <source>Contains at least 8 characters</source>
         <translation>至少包含8个字符</translation>
     </message>
     <message>
-        <location filename="../mobilehotspotwidget.cpp" line="245"/>
+        <location filename="../mobilehotspotwidget.cpp" line="249"/>
         <source>Hotspot</source>
         <translation>移动热点</translation>
     </message>
     <message>
-        <location filename="../mobilehotspotwidget.cpp" line="64"/>
+        <location filename="../mobilehotspotwidget.cpp" line="67"/>
         <source>Settings</source>
         <translation>设置</translation>
     </message>
     <message>
-        <location filename="../mobilehotspotwidget.cpp" line="67"/>
+        <location filename="../mobilehotspotwidget.cpp" line="70"/>
         <source>Settings desktop message</source>
         <translation>设置 桌面通知</translation>
     </message>
     <message>
-        <location filename="../mobilehotspotwidget.cpp" line="1103"/>
+        <location filename="../mobilehotspotwidget.cpp" line="1093"/>
         <source>use </source>
         <translation>使用 </translation>
     </message>
     <message>
-        <location filename="../mobilehotspotwidget.cpp" line="1104"/>
+        <location filename="../mobilehotspotwidget.cpp" line="1094"/>
         <source> share network, will interrupt local wireless connection</source>
         <translation> 进行热点共享，会中断本机无线网络连接</translation>
     </message>
     <message>
-        <location filename="../mobilehotspotwidget.cpp" line="381"/>
-        <location filename="../mobilehotspotwidget.cpp" line="400"/>
-        <location filename="../mobilehotspotwidget.cpp" line="484"/>
-        <location filename="../mobilehotspotwidget.cpp" line="526"/>
-        <location filename="../mobilehotspotwidget.cpp" line="791"/>
-        <source>hotspot already close</source>
-        <translation>热点已关闭</translation>
-    </message>
-    <message>
-        <location filename="../mobilehotspotwidget.cpp" line="550"/>
+        <location filename="../mobilehotspotwidget.cpp" line="546"/>
         <source>Open mobile hotspot</source>
         <translation>开启移动热点</translation>
     </message>
     <message>
-        <location filename="../mobilehotspotwidget.cpp" line="633"/>
+        <location filename="../mobilehotspotwidget.cpp" line="629"/>
         <source>Network Password</source>
         <translation>网络密码</translation>
     </message>
     <message>
-        <location filename="../mobilehotspotwidget.cpp" line="672"/>
+        <location filename="../mobilehotspotwidget.cpp" line="668"/>
         <source>Network Frequency band</source>
         <translation>网络频带</translation>
     </message>
     <message>
-        <location filename="../mobilehotspotwidget.cpp" line="697"/>
+        <location filename="../mobilehotspotwidget.cpp" line="693"/>
         <source>Shared NIC port</source>
         <translation>共享网卡端口</translation>
     </message>
     <message>
-        <source>Open</source>
-        <translation type="vanished">开启</translation>
-    </message>
-    <message>
-        <location filename="../mobilehotspotwidget.cpp" line="611"/>
+        <location filename="../mobilehotspotwidget.cpp" line="607"/>
         <source>Wi-Fi Name</source>
         <translation>Wi-Fi 名称</translation>
-    </message>
-    <message>
-        <source>Password</source>
-        <translation type="vanished">网络密码</translation>
-    </message>
-    <message>
-        <source>Frequency band</source>
-        <translation type="vanished">网络频带</translation>
-    </message>
-    <message>
-        <location filename="../mobilehotspotwidget.cpp" line="823"/>
-        <location filename="../mobilehotspotwidget.cpp" line="835"/>
-        <source>hotspot already open</source>
-        <translation>热点已开启</translation>
     </message>
 </context>
 </TS>

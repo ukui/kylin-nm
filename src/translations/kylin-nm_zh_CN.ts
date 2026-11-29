@@ -2,37 +2,6 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="zh_CN" sourcelanguage="en">
 <context>
-    <name>ConfForm</name>
-    <message>
-        <source>Manual</source>
-        <translation type="obsolete">手动</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>kylin-nm</source>
-        <translation type="obsolete">网络工具</translation>
-    </message>
-    <message>
-        <source>kylin network applet desktop message</source>
-        <translation type="obsolete">网络提示消息</translation>
-    </message>
-    <message>
-        <source>Will check the IP address conflict</source>
-        <translation type="vanished">正在检测ip地址冲突</translation>
-    </message>
-    <message>
-        <source>IPv4 address conflict, Please change IP</source>
-        <translation type="vanished">ip地址冲突，请更改ip</translation>
-    </message>
-    <message>
-        <source>IPv6 address conflict, Please change IP</source>
-        <translation type="obsolete">ip地址冲突，请更改ip {6 ?}</translation>
-    </message>
-</context>
-<context>
     <name>ConfigPage</name>
     <message>
         <location filename="../frontend/netdetails/configpage.cpp" line="60"/>
@@ -104,108 +73,85 @@
     </message>
 </context>
 <context>
-    <name>CopyButton</name>
-    <message>
-        <source>Copied successfully</source>
-        <translation type="vanished">复制成功</translation>
-    </message>
-    <message>
-        <source>Copied successfully!</source>
-        <translation type="vanished">复制成功！</translation>
-    </message>
-    <message>
-        <source>Copy all</source>
-        <translation type="vanished">复制全部</translation>
-    </message>
-</context>
-<context>
     <name>CreatNetPage</name>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="95"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="101"/>
         <source>Connection Name</source>
         <translation>网络名称</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="96"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="102"/>
         <source>IPv4Config</source>
         <translation>IPv4 配置</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="97"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="103"/>
         <source>Address</source>
         <translation>IPv4 地址</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="98"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="104"/>
         <source>Netmask</source>
         <translation>子网掩码</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="99"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="105"/>
         <source>Default Gateway</source>
         <translation>默认网关</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="152"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="158"/>
         <source>Connection name is empty or invalid</source>
         <translation>网络名称为空或无效</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="159"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="165"/>
         <source>IPv4 address is empty or invalid</source>
         <translation>Ipv4地址为空或非法</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="165"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="171"/>
         <source>IPv4 netMask is empty or invalid</source>
         <translation>IPv4子网掩码为空或无效</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="171"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="177"/>
         <source>IPv4 gateway is empty or invalid</source>
         <translation>IPv4网关为空或无效</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="236"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="242"/>
         <source> </source>
         <translation> </translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="335"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="341"/>
         <source>Address conflict</source>
         <translation>地址冲突</translation>
     </message>
     <message>
-        <source>Prefs DNS</source>
-        <translation type="vanished">首选 DNS</translation>
-    </message>
-    <message>
-        <source>Alternative DNS</source>
-        <translation type="vanished">备选 DNS</translation>
-    </message>
-    <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="117"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="123"/>
         <source>Auto(DHCP)</source>
         <translation>自动 (DHCP)</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="118"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="124"/>
         <source>Manual</source>
         <translation>手动</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="195"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="201"/>
         <source>Invalid address</source>
         <translation>无效的IP地址</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="213"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="219"/>
         <source>Invalid subnet mask</source>
         <translation>无效的子网掩码</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="234"/>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="235"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="240"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="241"/>
         <source>Required</source>
         <translation>必填</translation>
     </message>
@@ -294,236 +240,6 @@
     </message>
 </context>
 <context>
-    <name>DlgHideWifi</name>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>Connect</source>
-        <translation type="obsolete">连接</translation>
-    </message>
-    <message>
-        <source>None</source>
-        <translation type="obsolete">无</translation>
-    </message>
-</context>
-<context>
-    <name>DlgHideWifiEapFast</name>
-    <message>
-        <source>Username</source>
-        <translation type="obsolete">用户名</translation>
-    </message>
-    <message>
-        <source>Password</source>
-        <translation type="obsolete">密钥</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>Connect</source>
-        <translation type="obsolete">连接</translation>
-    </message>
-    <message>
-        <source>None</source>
-        <translation type="obsolete">无</translation>
-    </message>
-</context>
-<context>
-    <name>DlgHideWifiEapLeap</name>
-    <message>
-        <source>Username</source>
-        <translation type="obsolete">用户名</translation>
-    </message>
-    <message>
-        <source>Password</source>
-        <translation type="obsolete">密钥</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>Connect</source>
-        <translation type="obsolete">连接</translation>
-    </message>
-    <message>
-        <source>None</source>
-        <translation type="obsolete">无</translation>
-    </message>
-</context>
-<context>
-    <name>DlgHideWifiEapPeap</name>
-    <message>
-        <source>Domain</source>
-        <translation type="obsolete">域</translation>
-    </message>
-    <message>
-        <source>Username</source>
-        <translation type="obsolete">用户名</translation>
-    </message>
-    <message>
-        <source>Password</source>
-        <translation type="obsolete">密钥</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>Connect</source>
-        <translation type="obsolete">连接</translation>
-    </message>
-    <message>
-        <source>None</source>
-        <translation type="obsolete">无</translation>
-    </message>
-</context>
-<context>
-    <name>DlgHideWifiEapPwd</name>
-    <message>
-        <source>Username</source>
-        <translation type="obsolete">用户名</translation>
-    </message>
-    <message>
-        <source>Password</source>
-        <translation type="obsolete">密钥</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>Connect</source>
-        <translation type="obsolete">连接</translation>
-    </message>
-    <message>
-        <source>None</source>
-        <translation type="obsolete">无</translation>
-    </message>
-</context>
-<context>
-    <name>DlgHideWifiEapTTLS</name>
-    <message>
-        <source>Domain</source>
-        <translation type="obsolete">域</translation>
-    </message>
-    <message>
-        <source>Username</source>
-        <translation type="obsolete">用户名</translation>
-    </message>
-    <message>
-        <source>Password</source>
-        <translation type="obsolete">密钥</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>Connect</source>
-        <translation type="obsolete">连接</translation>
-    </message>
-    <message>
-        <source>None</source>
-        <translation type="obsolete">无</translation>
-    </message>
-</context>
-<context>
-    <name>DlgHideWifiEapTls</name>
-    <message>
-        <source>Identity</source>
-        <translation type="obsolete">匿名身份</translation>
-    </message>
-    <message>
-        <source>Domain</source>
-        <translation type="obsolete">域</translation>
-    </message>
-    <message>
-        <source>User certificate</source>
-        <translation type="obsolete">用户证书</translation>
-    </message>
-    <message>
-        <source>User private key</source>
-        <translation type="obsolete">用户私钥</translation>
-    </message>
-    <message>
-        <source>User key password</source>
-        <translation type="obsolete">用户密钥密码</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>Connect</source>
-        <translation type="obsolete">连接</translation>
-    </message>
-    <message>
-        <source>None</source>
-        <translation type="obsolete">无</translation>
-    </message>
-</context>
-<context>
-    <name>DlgHideWifiLeap</name>
-    <message>
-        <source>Username</source>
-        <translation type="obsolete">用户名</translation>
-    </message>
-    <message>
-        <source>Password</source>
-        <translation type="obsolete">密钥</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>Connect</source>
-        <translation type="obsolete">连接</translation>
-    </message>
-    <message>
-        <source>None</source>
-        <translation type="obsolete">无</translation>
-    </message>
-</context>
-<context>
-    <name>DlgHideWifiWep</name>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>Connect</source>
-        <translation type="obsolete">连接</translation>
-    </message>
-    <message>
-        <source>None</source>
-        <translation type="obsolete">无</translation>
-    </message>
-</context>
-<context>
-    <name>DlgHideWifiWpa</name>
-    <message>
-        <source>Password</source>
-        <translation type="obsolete">密钥</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>Connect</source>
-        <translation type="obsolete">连接</translation>
-    </message>
-    <message>
-        <source>None</source>
-        <translation type="obsolete">无</translation>
-    </message>
-</context>
-<context>
     <name>DnsSettingWidget</name>
     <message>
         <location filename="../frontend/netdetails/dnssettingwidget.cpp" line="51"/>
@@ -571,10 +287,6 @@
         <translation> 次</translation>
     </message>
     <message>
-        <source>Close</source>
-        <translation type="vanished">关闭</translation>
-    </message>
-    <message>
         <location filename="../frontend/netdetails/dnssettingwidget.cpp" line="83"/>
         <source>Cancel</source>
         <translation>取消</translation>
@@ -587,14 +299,6 @@
 </context>
 <context>
     <name>EnterpriseWlanDialog</name>
-    <message>
-        <source>Connect Enterprise WLAN</source>
-        <translation type="vanished">连接企业网</translation>
-    </message>
-    <message>
-        <source>Close</source>
-        <translation type="vanished">关闭</translation>
-    </message>
     <message>
         <location filename="../frontend/enterprise-wlan/enterprisewlandialog.cpp" line="103"/>
         <source>Wi-Fi network requires authentication</source>
@@ -623,22 +327,6 @@
 </context>
 <context>
     <name>FirewallDialog</name>
-    <message>
-        <source>Allow your computer to be discovered by other computers and devices on this network？</source>
-        <translation type="vanished">是否允许你的电脑被此网络上的其他电脑和设备发现？</translation>
-    </message>
-    <message>
-        <source>It is recommended that you enable this feature on your home and work networks rather than public networks.</source>
-        <translation type="vanished">建议你在家庭和工作网络上而非公共网络上启用此功能。</translation>
-    </message>
-    <message>
-        <source>Yse</source>
-        <translation type="vanished">是</translation>
-    </message>
-    <message>
-        <source>No</source>
-        <translation type="vanished">否</translation>
-    </message>
     <message>
         <location filename="../frontend/networkmode/firewalldialog.cpp" line="95"/>
         <source>Allow other devices on this network to discover this computer?</source>
@@ -681,14 +369,6 @@
         <location filename="../frontend/netdetails/ipv4page.cpp" line="71"/>
         <source>Default Gateway</source>
         <translation>默认网关</translation>
-    </message>
-    <message>
-        <source>Prefs DNS</source>
-        <translation type="vanished">首选 DNS</translation>
-    </message>
-    <message>
-        <source>Alternative DNS</source>
-        <translation type="vanished">备选 DNS</translation>
     </message>
     <message>
         <location filename="../frontend/netdetails/ipv4page.cpp" line="121"/>
@@ -760,14 +440,6 @@
         <translation>默认网关</translation>
     </message>
     <message>
-        <source>Prefs DNS</source>
-        <translation type="vanished">首选 DNS</translation>
-    </message>
-    <message>
-        <source>Alternative DNS</source>
-        <translation type="vanished">备选 DNS</translation>
-    </message>
-    <message>
         <location filename="../frontend/netdetails/ipv6page.cpp" line="182"/>
         <source>Auto(DHCP)</source>
         <translation>自动</translation>
@@ -812,62 +484,209 @@
 <context>
     <name>JoinHiddenWiFiPage</name>
     <message>
-        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="219"/>
+        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="376"/>
         <source>Please enter the network information</source>
         <translation>请输入您想要加入的网络信息</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="224"/>
+        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="381"/>
         <source>Network name(SSID)</source>
         <translation>网络名 (SSID)</translation>
     </message>
     <message>
-        <source>Remember the Network</source>
-        <translation type="vanished">记住该网络</translation>
-    </message>
-    <message>
-        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="132"/>
+        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="284"/>
         <source>Connect WIFI</source>
         <translation>连接WIFI</translation>
     </message>
     <message>
-        <source>Please enter the network information to connect</source>
-        <translation type="vanished">请输入要连接的网络信息</translation>
-    </message>
-    <message>
-        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="133"/>
+        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="285"/>
         <source>Please check network config</source>
         <translation>请检查网络配置</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="134"/>
+        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="286"/>
         <source>Connect</source>
         <translation>连接</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="225"/>
+        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="382"/>
         <source>Show Network List</source>
         <translation>显示网络列表</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="226"/>
+        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="383"/>
         <source>Cancel</source>
         <translation>取消</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="227"/>
+        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="384"/>
         <source>Join</source>
         <translation>加入</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="236"/>
+        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="393"/>
         <source>Required</source>
         <translation>必填</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="238"/>
+        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="395"/>
         <source>Find and Join WLAN</source>
         <translation>查找并加入无线局域网络</translation>
+    </message>
+</context>
+<context>
+    <name>KyConnectOperation</name>
+    <message>
+        <location filename="../backend/dbus-interface/kylinconnectoperation.cpp" line="134"/>
+        <location filename="../backend/dbus-interface/kylinconnectoperation.cpp" line="309"/>
+        <source>it can not find connection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../backend/dbus-interface/kylinconnectoperation.cpp" line="164"/>
+        <source>the connect type is</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../backend/dbus-interface/kylinconnectoperation.cpp" line="166"/>
+        <source>, but it is not wired</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../backend/dbus-interface/kylinconnectoperation.cpp" line="193"/>
+        <source>device Identifier is empty, its name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../backend/dbus-interface/kylinconnectoperation.cpp" line="230"/>
+        <source>activate connection failed: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../backend/dbus-interface/kylinconnectoperation.cpp" line="267"/>
+        <source>it can not find the activate connect</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../backend/dbus-interface/kylinconnectoperation.cpp" line="268"/>
+        <source>uuid</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../backend/dbus-interface/kylinconnectoperation.cpp" line="284"/>
+        <source>deactivation of connection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../backend/dbus-interface/kylinconnectoperation.cpp" line="285"/>
+        <source>failed:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>KyVpnConnectOperation</name>
+    <message>
+        <location filename="../backend/dbus-interface/kyvpnconnectoperation.cpp" line="38"/>
+        <source>create vpn connection failed: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../backend/dbus-interface/kyvpnconnectoperation.cpp" line="1497"/>
+        <source>the connect type is</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../backend/dbus-interface/kyvpnconnectoperation.cpp" line="1499"/>
+        <source>, but it is not vpn</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../backend/dbus-interface/kyvpnconnectoperation.cpp" line="1513"/>
+        <source>activate vpn connection failed: </source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>KyWiredConnectOperation</name>
+    <message>
+        <location filename="../backend/dbus-interface/kylinwiredconnectoperation.cpp" line="69"/>
+        <source>create wired connection failed: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../backend/dbus-interface/kylinwiredconnectoperation.cpp" line="87"/>
+        <location filename="../backend/dbus-interface/kylinwiredconnectoperation.cpp" line="287"/>
+        <source>it can not find connection</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>KyWirelessConnectOperation</name>
+    <message>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="186"/>
+        <source>create wireless connection failed: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="220"/>
+        <source>create wireless tls connection failed: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="254"/>
+        <source>create wireless peap connection failed: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="288"/>
+        <source>create wireless ttls connection failed: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="323"/>
+        <source>create wireless leap connection failed: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="358"/>
+        <source>create wireless pwd connection failed: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="393"/>
+        <source>create wireless fast connection failed: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="409"/>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="435"/>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="455"/>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="482"/>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="514"/>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="531"/>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="558"/>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="576"/>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="594"/>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="612"/>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="630"/>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="648"/>
+        <source>it can not find connection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="1385"/>
+        <source>Create hotspot faild.UUID is empty, its name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="1399"/>
+        <source>Create hotspot faild.Device Identifier is empty, its name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="1409"/>
+        <source>Create hotspot faild. </source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -944,50 +763,38 @@
         <translation>其他网络</translation>
     </message>
     <message>
-        <source>Connected, no internet access</source>
-        <translation type="vanished">已连接，无互联网</translation>
-    </message>
-    <message>
-        <location filename="../frontend/tab-pages/lanpage.cpp" line="1590"/>
+        <location filename="../frontend/tab-pages/lanpage.cpp" line="1594"/>
         <source>Connected, restricting access</source>
         <translation>已连接，网络受限</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/lanpage.cpp" line="1600"/>
+        <location filename="../frontend/tab-pages/lanpage.cpp" line="1604"/>
         <source>No internet access. Please click Network Check to specific reasons.</source>
         <translation>无法访问互联网。请点击网络检测，查看具体原因。</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/lanpage.cpp" line="1610"/>
+        <location filename="../frontend/tab-pages/lanpage.cpp" line="1614"/>
         <source>Network Check</source>
         <translation>网络检测</translation>
     </message>
     <message>
-        <source>LAN Disconnected Successfully</source>
-        <translation type="vanished">有线网络已断开</translation>
-    </message>
-    <message>
-        <location filename="../frontend/tab-pages/lanpage.cpp" line="1411"/>
+        <location filename="../frontend/tab-pages/lanpage.cpp" line="1415"/>
         <source>Wired Device not carried</source>
         <translation>未插入网线</translation>
     </message>
     <message>
-        <source>LAN Connected Successfully</source>
-        <translation type="vanished">有线网络已连接</translation>
-    </message>
-    <message>
-        <location filename="../frontend/tab-pages/lanpage.cpp" line="1532"/>
-        <location filename="../frontend/tab-pages/lanpage.cpp" line="1535"/>
+        <location filename="../frontend/tab-pages/lanpage.cpp" line="1536"/>
+        <location filename="../frontend/tab-pages/lanpage.cpp" line="1539"/>
         <source>Connected: </source>
         <translation>已连接: </translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/lanpage.cpp" line="1522"/>
+        <location filename="../frontend/tab-pages/lanpage.cpp" line="1526"/>
         <source>Not Connected</source>
         <translation>未连接</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/lanpage.cpp" line="1532"/>
+        <location filename="../frontend/tab-pages/lanpage.cpp" line="1536"/>
         <source>(Limited)</source>
         <translation>(网络受限)</translation>
     </message>
@@ -1008,71 +815,59 @@
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../frontend/mainwindow.cpp" line="271"/>
-        <location filename="../frontend/mainwindow.cpp" line="302"/>
+        <location filename="../frontend/mainwindow.cpp" line="265"/>
+        <location filename="../frontend/mainwindow.cpp" line="296"/>
         <source>kylin-nm</source>
         <translation>网络工具</translation>
     </message>
     <message>
-        <location filename="../frontend/mainwindow.cpp" line="465"/>
+        <location filename="../frontend/mainwindow.cpp" line="460"/>
         <source>LAN</source>
         <translatorcomment>有线网络</translatorcomment>
         <translation>有线网络</translation>
     </message>
     <message>
-        <location filename="../frontend/mainwindow.cpp" line="467"/>
+        <location filename="../frontend/mainwindow.cpp" line="462"/>
         <source>WLAN</source>
         <translatorcomment>无线局域网</translatorcomment>
         <translation>无线局域网</translation>
     </message>
     <message>
-        <source>Show MainWindow</source>
-        <translation type="vanished">打开网络工具</translation>
-    </message>
-    <message>
-        <location filename="../frontend/mainwindow.cpp" line="500"/>
+        <location filename="../frontend/mainwindow.cpp" line="495"/>
         <source>Settings</source>
         <translatorcomment>设置网络项</translatorcomment>
         <translation>设置网络项</translation>
     </message>
     <message>
-        <location filename="../frontend/mainwindow.cpp" line="501"/>
+        <location filename="../frontend/mainwindow.cpp" line="496"/>
         <source>Network Connectivity Detection</source>
         <translation>网络连通性检测</translation>
     </message>
     <message>
-        <location filename="../frontend/mainwindow.cpp" line="842"/>
-        <location filename="../frontend/mainwindow.cpp" line="1204"/>
+        <location filename="../frontend/mainwindow.cpp" line="847"/>
+        <location filename="../frontend/mainwindow.cpp" line="1252"/>
         <source>Network tool</source>
         <translation>网络工具</translation>
     </message>
     <message>
-        <location filename="../frontend/mainwindow.cpp" line="856"/>
+        <location filename="../frontend/mainwindow.cpp" line="861"/>
         <source>Network Card</source>
         <translation>网卡</translation>
     </message>
     <message>
-        <location filename="../frontend/mainwindow.cpp" line="950"/>
+        <location filename="../frontend/mainwindow.cpp" line="959"/>
         <source>Connected</source>
         <translation>已连接</translation>
     </message>
     <message>
-        <location filename="../frontend/mainwindow.cpp" line="950"/>
+        <location filename="../frontend/mainwindow.cpp" line="959"/>
         <source>Not Connected</source>
         <translation>未连接</translation>
     </message>
     <message>
-        <location filename="../frontend/mainwindow.cpp" line="1187"/>
+        <location filename="../frontend/mainwindow.cpp" line="1235"/>
         <source>Not connected to the network</source>
         <translation>未连接网络</translation>
-    </message>
-    <message>
-        <source>Connection Failed</source>
-        <translation type="vanished">连接失败</translation>
-    </message>
-    <message>
-        <source>&lt;b&gt;Failed to connect enterprise wifi &quot;%1&quot;&lt;/b&gt;&lt;br/&gt;Failed to connect, please check network config.</source>
-        <translation type="vanished">&lt;b&gt;企业WIFI &quot;%1&quot;连接失败&lt;/b&gt;&lt;br/&gt;连接失败，请检查网络配置。</translation>
     </message>
 </context>
 <context>
@@ -1136,10 +931,6 @@
         <translation>开始检测 IPv6 地址冲突</translation>
     </message>
     <message>
-        <source>Close</source>
-        <translation type="vanished">关闭</translation>
-    </message>
-    <message>
         <location filename="../frontend/netdetails/netdetail.cpp" line="429"/>
         <source>Config</source>
         <translation>配置</translation>
@@ -1189,22 +980,6 @@
         <translation>自动</translation>
     </message>
     <message>
-        <source>start check ipv4 address conflict</source>
-        <translation type="vanished">开始检测 ipv4 地址冲突</translation>
-    </message>
-    <message>
-        <source>start check ipv6 address conflict</source>
-        <translation type="vanished">开始检测 ipv6 地址冲突</translation>
-    </message>
-    <message>
-        <source>ipv4 address conflict!</source>
-        <translation type="vanished">ipv4地址冲突！</translation>
-    </message>
-    <message>
-        <source>ipv6 address conflict!</source>
-        <translation type="vanished">ipv6地址冲突！</translation>
-    </message>
-    <message>
         <location filename="../frontend/netdetails/netdetail.cpp" line="1233"/>
         <source>this wifi no support enterprise type</source>
         <translation>此 wifi 不支持企业网类型</translation>
@@ -1224,57 +999,6 @@
         <source>this wifi no support WPA3 type</source>
         <translation>此 wifi 不支持 WPA3 类型</translation>
     </message>
-    <message>
-        <source>SSID:</source>
-        <translation type="obsolete">SSID：</translation>
-    </message>
-    <message>
-        <source>Protocol:</source>
-        <translation type="obsolete">协议：</translation>
-    </message>
-    <message>
-        <source>Hz:</source>
-        <translation type="obsolete">网络频带：</translation>
-    </message>
-    <message>
-        <source>Chan:</source>
-        <translation type="obsolete">网络通道：</translation>
-    </message>
-    <message>
-        <source>BandWidth:</source>
-        <translation type="obsolete">带宽：</translation>
-    </message>
-    <message>
-        <source>IPv4:</source>
-        <translation type="obsolete">IPv4地址：</translation>
-    </message>
-    <message>
-        <source>IPv4 DNS:</source>
-        <translation type="obsolete">IPv4 DNS服务器：</translation>
-    </message>
-    <message>
-        <source>IPv6:</source>
-        <translation type="obsolete">本地链接IPv6地址：</translation>
-    </message>
-    <message>
-        <source>Mac:</source>
-        <translation type="obsolete">物理地址：</translation>
-    </message>
-</context>
-<context>
-    <name>OldMainWindow</name>
-    <message>
-        <source>kylin-nm</source>
-        <translation type="obsolete">网络工具</translation>
-    </message>
-    <message>
-        <source>Show MainWindow</source>
-        <translation type="obsolete">打开网络工具</translation>
-    </message>
-    <message>
-        <source>Not connected</source>
-        <translation type="obsolete">未连接</translation>
-    </message>
 </context>
 <context>
     <name>OneConnForm</name>
@@ -1283,26 +1007,6 @@
         <source>Form</source>
         <translation>Form</translation>
     </message>
-    <message>
-        <source>Connect</source>
-        <translation type="obsolete">连接</translation>
-    </message>
-    <message>
-        <source>Disconnect</source>
-        <translation type="obsolete">断开</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>Forget</source>
-        <translation type="obsolete">忘记此网络</translation>
-    </message>
-    <message>
-        <source>None</source>
-        <translation type="obsolete">无</translation>
-    </message>
 </context>
 <context>
     <name>OneLancForm</name>
@@ -1310,22 +1014,6 @@
         <location filename="../frontend/list-items/onelancform.ui" line="14"/>
         <source>Form</source>
         <translation>Form</translation>
-    </message>
-    <message>
-        <source>Connect</source>
-        <translation type="obsolete">连接</translation>
-    </message>
-    <message>
-        <source>Disconnect</source>
-        <translation type="obsolete">断开</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>Not connected</source>
-        <translation type="obsolete">未连接</translation>
     </message>
 </context>
 <context>
@@ -1394,7 +1082,7 @@
     <message>
         <location filename="../frontend/netdetails/securitypage.cpp" line="233"/>
         <location filename="../frontend/netdetails/securitypage.cpp" line="241"/>
-        <location filename="../frontend/netdetails/securitypage.h" line="128"/>
+        <location filename="../frontend/netdetails/securitypage.h" line="129"/>
         <source>Required</source>
         <translation>必填</translation>
     </message>
@@ -1419,14 +1107,14 @@
         <location filename="../frontend/netdetails/securitypage.cpp" line="260"/>
         <location filename="../frontend/netdetails/securitypage.cpp" line="263"/>
         <location filename="../frontend/netdetails/securitypage.cpp" line="283"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="361"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="504"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1043"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1127"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1161"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1183"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1206"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="362"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="510"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1098"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1182"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1216"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1238"/>
         <location filename="../frontend/netdetails/securitypage.cpp" line="1261"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1316"/>
         <source>None</source>
         <translation>无</translation>
     </message>
@@ -1484,61 +1172,57 @@
         <translation>每次询问这个密码</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="998"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1053"/>
         <source>Wifi password length less than 8</source>
         <translation>wifi密钥长度低于八位</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1006"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1061"/>
         <source>TLS identity is empty</source>
         <translation>TLS匿名身份为空</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1012"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1067"/>
         <source>CA cert filepath is invalid</source>
         <translation>CA证书文件路径非法</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1019"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1074"/>
         <source>Client cert filepath is invalid</source>
         <translation>用户证书文件路径无效</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1026"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1081"/>
         <source>Client private key filepath is invalid</source>
         <translation>用户私钥文件路径无效</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1032"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1087"/>
         <source>Client private key password is empty</source>
         <translation>用户密钥密码为空</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1038"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1051"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1093"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1106"/>
         <source>User name or user password is empty</source>
         <translation>用户名或密钥为空</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1045"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1100"/>
         <source>No PAC file is selected </source>
         <translation>未选择PAC文件</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1149"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1174"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1196"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1204"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1229"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1251"/>
         <source>Choose a CA certificate</source>
         <translation>选择一个 CA 证书</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1252"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1307"/>
         <source>PAC Files ( *.pac)</source>
         <translation>PAC Files ( *.pac)</translation>
-    </message>
-    <message>
-        <source>CA Files (*.pem *.der *.p12 *.crt *.cer *.pfx)</source>
-        <translation type="vanished">CA 证书 (*.pem *.der *.p12 *.crt *.cer *.pfx)</translation>
     </message>
     <message>
         <location filename="../frontend/netdetails/securitypage.cpp" line="276"/>
@@ -1571,23 +1255,19 @@
         <translation>两者兼用</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1150"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1175"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1197"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1205"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1230"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1252"/>
         <source>CA Files ( *.pem *.der *.p12 *.crt *.cer *.pfx)</source>
         <translation>CA Files ( *.pem *.der *.p12 *.crt *.cer *.pfx)</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1251"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1306"/>
         <source>Choose a PAC file</source>
         <translation>选择一个 PAC 文件</translation>
     </message>
     <message>
-        <source>PAC Files (*.pac)</source>
-        <translation type="vanished">PAC 文件(*.pac)</translation>
-    </message>
-    <message>
-        <location filename="../frontend/netdetails/securitypage.h" line="129"/>
+        <location filename="../frontend/netdetails/securitypage.h" line="130"/>
         <source> </source>
         <translation> </translation>
     </message>
@@ -1626,13 +1306,6 @@
     </message>
 </context>
 <context>
-    <name>VpnPage</name>
-    <message>
-        <source>Wired Device not carried</source>
-        <translation type="obsolete">未插入网线</translation>
-    </message>
-</context>
-<context>
     <name>WarningDialog</name>
     <message>
         <location filename="../frontend/netdetails/netdetail.cpp" line="81"/>
@@ -1643,49 +1316,6 @@
         <location filename="../frontend/netdetails/netdetail.cpp" line="84"/>
         <source>Confirm</source>
         <translation>确定</translation>
-    </message>
-</context>
-<context>
-    <name>WiFiConfigDialog</name>
-    <message>
-        <location filename="../frontend/wificonfigdialog.ui" line="14"/>
-        <source>Dialog</source>
-        <translation>Dialog</translation>
-    </message>
-    <message>
-        <location filename="../frontend/wificonfigdialog.cpp" line="41"/>
-        <source>WLAN Authentication</source>
-        <translation>WLAN认证</translation>
-    </message>
-    <message>
-        <location filename="../frontend/wificonfigdialog.cpp" line="52"/>
-        <source>Input WLAN Information Please</source>
-        <translation>请输入WLAN信息</translation>
-    </message>
-    <message>
-        <location filename="../frontend/wificonfigdialog.cpp" line="53"/>
-        <source>WLAN ID：</source>
-        <translation>WLAN ID：</translation>
-    </message>
-    <message>
-        <location filename="../frontend/wificonfigdialog.cpp" line="54"/>
-        <source>WLAN Name:</source>
-        <translation>WLAN 名称:</translation>
-    </message>
-    <message>
-        <location filename="../frontend/wificonfigdialog.cpp" line="55"/>
-        <source>Password：</source>
-        <translation>密码：</translation>
-    </message>
-    <message>
-        <location filename="../frontend/wificonfigdialog.cpp" line="56"/>
-        <source>Cancl</source>
-        <translation>取消</translation>
-    </message>
-    <message>
-        <location filename="../frontend/wificonfigdialog.cpp" line="57"/>
-        <source>Ok</source>
-        <translation>确认</translation>
     </message>
 </context>
 <context>
@@ -1734,10 +1364,6 @@
 <context>
     <name>WlanMoreItem</name>
     <message>
-        <source>More...</source>
-        <translation type="vanished">更多...</translation>
-    </message>
-    <message>
         <location filename="../frontend/list-items/wlanmoreitem.cpp" line="28"/>
         <source>Add Others...</source>
         <translation>加入其他网络...</translation>
@@ -1746,139 +1372,76 @@
 <context>
     <name>WlanPage</name>
     <message>
-        <location filename="../frontend/tab-pages/wlanpage.cpp" line="147"/>
+        <location filename="../frontend/tab-pages/wlanpage.cpp" line="148"/>
         <source>WLAN</source>
         <translation>无线局域网</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/wlanpage.cpp" line="123"/>
-        <location filename="../frontend/tab-pages/wlanpage.cpp" line="596"/>
+        <location filename="../frontend/tab-pages/wlanpage.cpp" line="124"/>
+        <location filename="../frontend/tab-pages/wlanpage.cpp" line="597"/>
         <source>No wireless network card detected</source>
         <translation>未检测到无线网卡</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/wlanpage.cpp" line="149"/>
+        <location filename="../frontend/tab-pages/wlanpage.cpp" line="150"/>
         <source>Activated WLAN</source>
         <translation>我的网络</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/wlanpage.cpp" line="160"/>
+        <location filename="../frontend/tab-pages/wlanpage.cpp" line="161"/>
         <source>Other WLAN</source>
         <translation>其他网络</translation>
     </message>
     <message>
-        <source>More...</source>
-        <translation type="vanished">更多...</translation>
-    </message>
-    <message>
-        <location filename="../frontend/tab-pages/wlanpage.cpp" line="1184"/>
+        <location filename="../frontend/tab-pages/wlanpage.cpp" line="1232"/>
         <source>WLAN Connected Successfully</source>
         <translation>无线网络已连接</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/wlanpage.cpp" line="1180"/>
+        <location filename="../frontend/tab-pages/wlanpage.cpp" line="1228"/>
         <source>WLAN Disconnected Successfully</source>
         <translation>无线网络已断开</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/wlanpage.cpp" line="1077"/>
+        <location filename="../frontend/tab-pages/wlanpage.cpp" line="1125"/>
         <source>The routing end rejects the access of the device</source>
         <translation>网络拒绝加入，连接失败</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/wlanpage.cpp" line="1079"/>
+        <location filename="../frontend/tab-pages/wlanpage.cpp" line="1127"/>
         <source>The network access at the routing end is full</source>
         <translation>网络接入已满</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/wlanpage.cpp" line="1474"/>
+        <location filename="../frontend/tab-pages/wlanpage.cpp" line="1532"/>
         <source>usd set offline mode failed: </source>
         <translation>设置离线模式失败: </translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/wlanpage.cpp" line="1986"/>
+        <location filename="../frontend/tab-pages/wlanpage.cpp" line="2052"/>
         <source>Connected: </source>
         <translation>已连接: </translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/wlanpage.cpp" line="1988"/>
+        <location filename="../frontend/tab-pages/wlanpage.cpp" line="2054"/>
         <source>Not Connected</source>
         <translation>未连接</translation>
-    </message>
-    <message>
-        <source>(Limited)</source>
-        <translation type="vanished">(网络受限)</translation>
-    </message>
-</context>
-<context>
-    <name>WpaWifiDialog</name>
-    <message>
-        <source>EAP type</source>
-        <translation type="obsolete">EAP方法</translation>
-    </message>
-    <message>
-        <source>Username</source>
-        <translation type="obsolete">用户名</translation>
-    </message>
-    <message>
-        <source>Password</source>
-        <translation type="obsolete">密钥</translation>
-    </message>
-    <message>
-        <source>Ask pwd each query</source>
-        <translation type="obsolete">每次询问密码</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>Connect</source>
-        <translation type="obsolete">连接</translation>
-    </message>
-    <message>
-        <source>None</source>
-        <translation type="obsolete">无</translation>
-    </message>
-    <message>
-        <source>Choose from file...</source>
-        <translation type="obsolete">从文件选择...</translation>
-    </message>
-    <message>
-        <source>Choose a CA certificate</source>
-        <translation type="obsolete">选择一个CA证书</translation>
-    </message>
-    <message>
-        <source>CA Files (*.pem *.der *.p12 *.crt *.cer *.pfx)</source>
-        <translation type="obsolete">CA 证书 (*.pem *.der *.p12 *.crt *.cer *.pfx)</translation>
-    </message>
-    <message>
-        <source>Identity</source>
-        <translation type="obsolete">匿名身份</translation>
-    </message>
-    <message>
-        <source>Domain</source>
-        <translation type="obsolete">域</translation>
-    </message>
-    <message>
-        <source>no need for CA certificate</source>
-        <translation type="obsolete">不需要CA证书</translation>
     </message>
 </context>
 <context>
     <name>main</name>
     <message>
-        <location filename="../main.cpp" line="124"/>
+        <location filename="../main.cpp" line="125"/>
         <source>kylinnm</source>
         <translation>网络工具</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="128"/>
+        <location filename="../main.cpp" line="129"/>
         <source>show kylin-nm wifi page</source>
         <translation>显示无线页面</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="129"/>
+        <location filename="../main.cpp" line="130"/>
         <source>show kylin-nm lan page</source>
         <translation>显示有线页面</translation>
     </message>

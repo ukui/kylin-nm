@@ -56,7 +56,7 @@ INSTALLS += target \
 TRANSLATIONS += \
         translations/zh_Hant.ts \
         translations/zh_CN.ts \
-	translations/zh_HK.ts \
+        translations/zh_HK.ts \
         translations/ug.ts \
         translations/tr.ts \
         translations/mn.ts \
@@ -69,10 +69,12 @@ TRANSLATIONS += \
         translations/vi.ts \
         translations/ms.ts \
         translations/th.ts \
-        translations/bo.ts\
+        translations/bo.ts \
         translations/bo_CN.ts \
- \
-    translations/ko_KP.ts \
-    translations/khb_CN.ts \
-    translations/ar.ts
+        translations/ko_KP.ts \
+        translations/khb_CN.ts \
+        translations/ar.ts \
+        translations/id.ts \
+        translations/lo.ts \
+        translations/my.ts
 

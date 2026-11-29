@@ -4,248 +4,256 @@
 <context>
     <name>AptProxyDialog</name>
     <message>
-        <location filename="../aptproxydialog.cpp" line="43"/>
+        <location filename="../aptproxydialog.cpp" line="47" />
         <source>Set APT Proxy</source>
-        <translation>Set APT Proxy</translation>
+        <translation>APT ပရောက်စီ သတ်မှတ်မည်</translation>
     </message>
     <message>
-        <source>Server Address</source>
-        <translation type="vanished">服务器地址</translation>
-    </message>
-    <message>
-        <source>Port</source>
-        <translation type="vanished">端口</translation>
-    </message>
-    <message>
-        <location filename="../aptproxydialog.cpp" line="60"/>
+        <location filename="../aptproxydialog.cpp" line="64" />
         <source>Http Address</source>
-        <translation>Http Proxy</translation>
+        <translation>Http ပရောက်စီ</translation>
     </message>
     <message>
-        <location filename="../aptproxydialog.cpp" line="80"/>
+        <location filename="../aptproxydialog.cpp" line="84" />
         <source>Http Port</source>
-        <translation>Http Port</translation>
+        <translation>Http ပေါ့တ်</translation>
     </message>
     <message>
-        <location filename="../aptproxydialog.cpp" line="100"/>
+        <location filename="../aptproxydialog.cpp" line="104" />
         <source>Https Address</source>
-        <translation>Https Proxy</translation>
+        <translation>Https ပရောက်စီ</translation>
     </message>
     <message>
-        <location filename="../aptproxydialog.cpp" line="119"/>
+        <location filename="../aptproxydialog.cpp" line="123" />
         <source>Https Port</source>
-        <translation>Https Port</translation>
+        <translation>Https ပေါ့တ်</translation>
     </message>
     <message>
-        <location filename="../aptproxydialog.cpp" line="140"/>
+        <location filename="../aptproxydialog.cpp" line="144" />
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>ပယ်ဖျက်မည်</translation>
     </message>
     <message>
-        <location filename="../aptproxydialog.cpp" line="144"/>
+        <location filename="../aptproxydialog.cpp" line="148" />
         <source>Confirm</source>
-        <translation>OK</translation>
+        <translation>အတည်ပြုမည်</translation>
     </message>
+</context>
+<context>
+    <name>CertificationDialog</name>
+    <message>
+        <location filename="../certificationdialog.ui" line="26" />
+        <location filename="../certificationdialog.ui" line="88" />
+        <source>UserCertification</source>
+        <translation type="unfinished" /></message>
+    <message>
+        <location filename="../certificationdialog.ui" line="161" />
+        <source>User:</source>
+        <translation type="unfinished" /></message>
+    <message>
+        <location filename="../certificationdialog.ui" line="238" />
+        <source>Passwd:</source>
+        <translation type="unfinished" /></message>
+    <message>
+        <location filename="../certificationdialog.ui" line="298" />
+        <source>Close</source>
+        <translation type="unfinished" /></message>
 </context>
 <context>
     <name>Proxy</name>
     <message>
-        <location filename="../proxy.cpp" line="72"/>
+        <location filename="../proxy.cpp" line="77" />
         <source>Proxy</source>
-        <translation>Proxy</translation>
+        <translation>ပရောက်စီ</translation>
     </message>
     <message>
-        <location filename="../proxy.cpp" line="213"/>
+        <location filename="../proxy.cpp" line="218" />
         <source>Start using</source>
-        <translation>Enable</translation>
+        <translation>ဖွင့်မည်</translation>
     </message>
     <message>
-        <location filename="../proxy.cpp" line="227"/>
+        <location filename="../proxy.cpp" line="232" />
         <source>Proxy mode</source>
-        <translation>Proxy Type</translation>
+        <translation>ပရောက်စီ အမျိုးအစား</translation>
     </message>
     <message>
-        <location filename="../proxy.cpp" line="232"/>
+        <location filename="../proxy.cpp" line="237" />
         <source>Auto</source>
-        <translation>Auto</translation>
+        <translation>အလိုအလျောက်</translation>
     </message>
     <message>
-        <location filename="../proxy.cpp" line="236"/>
+        <location filename="../proxy.cpp" line="241" />
         <source>Manual</source>
-        <translation>Manual</translation>
+        <translation>လက်ဖြင့်</translation>
     </message>
     <message>
-        <location filename="../proxy.cpp" line="391"/>
+        <location filename="../proxy.cpp" line="395" />
         <source>Application Proxy</source>
-        <translation>Apply Proxy</translation>
+        <translation>အက်ပ် ပရောက်စီ</translation>
     </message>
     <message>
-        <location filename="../proxy.cpp" line="510"/>
+        <location filename="../proxy.cpp" line="514" />
         <source>System Proxy</source>
-        <translation>System Proxy</translation>
         <extra-contents_path>/Proxy/System Proxy</extra-contents_path>
-    </message>
+    <translation>စနစ် ပရောက်စီ</translation>
+        </message>
     <message>
-        <location filename="../proxy.cpp" line="512"/>
+        <location filename="../proxy.cpp" line="516" />
         <source>Auto url</source>
-        <translation>Configuration URL</translation>
         <extra-contents_path>/Proxy/Auto url</extra-contents_path>
-    </message>
+    <translation>ဖွဲ့စည်းမှုပုံစံ URL</translation>
+        </message>
     <message>
-        <location filename="../proxy.cpp" line="514"/>
+        <location filename="../proxy.cpp" line="518" />
         <source>Http Proxy</source>
-        <translation>HTTP Proxy</translation>
         <extra-contents_path>/Proxy/Http Proxy</extra-contents_path>
-    </message>
+    <translation>HTTP ပရောက်စီ</translation>
+        </message>
     <message>
-        <location filename="../proxy.cpp" line="516"/>
+        <location filename="../proxy.cpp" line="520" />
         <source>Https Proxy</source>
-        <translation>HTTPS Proxy</translation>
         <extra-contents_path>/Proxy/Https Proxy</extra-contents_path>
-    </message>
+    <translation>HTTPS ပရောက်စီ</translation>
+        </message>
     <message>
-        <location filename="../proxy.cpp" line="518"/>
+        <location filename="../proxy.cpp" line="522" />
         <source>Ftp Proxy</source>
-        <translation>FTP Proxy</translation>
         <extra-contents_path>/Proxy/Ftp Proxy</extra-contents_path>
-    </message>
+    <translation>FTP ပရောက်စီ</translation>
+        </message>
     <message>
-        <location filename="../proxy.cpp" line="520"/>
+        <location filename="../proxy.cpp" line="524" />
         <source>Socks Proxy</source>
-        <translation>SOCKS Proxy</translation>
         <extra-contents_path>/Proxy/Socks Proxy</extra-contents_path>
-    </message>
+    <translation>SOCKS ပရောက်စီ</translation>
+        </message>
     <message>
-        <location filename="../proxy.cpp" line="521"/>
-        <location filename="../proxy.cpp" line="522"/>
-        <location filename="../proxy.cpp" line="523"/>
-        <location filename="../proxy.cpp" line="524"/>
-        <location filename="../proxy.cpp" line="1334"/>
+        <location filename="../proxy.cpp" line="525" />
+        <location filename="../proxy.cpp" line="526" />
+        <location filename="../proxy.cpp" line="527" />
+        <location filename="../proxy.cpp" line="528" />
+        <location filename="../proxy.cpp" line="1338" />
         <source>Port</source>
-        <translation>Port</translation>
+        <translation>ပို့တ်</translation>
     </message>
     <message>
-        <location filename="../proxy.cpp" line="525"/>
+        <location filename="../proxy.cpp" line="529" />
         <source>List of ignored hosts. more than one entry, please separate with english semicolon(;)</source>
-        <translation>List of ignored hosts, please use semicolons (;)</translation>
+        <translation>လျစ်လျူရှုထားသော ဟို့စ် စာရင်း၊ ကျေးဇူးပြု၍ အင်္ဂလိပ် ဆီမီကိုလွန် (;) ကို အသုံးပြုပါ</translation>
     </message>
     <message>
-        <location filename="../proxy.cpp" line="529"/>
-        <location filename="../proxy.cpp" line="531"/>
+        <location filename="../proxy.cpp" line="533" />
+        <location filename="../proxy.cpp" line="535" />
         <source>App Proxy</source>
-        <translation>Apply Proxy</translation>
         <extra-contents_path>/Proxy/App Proxy</extra-contents_path>
-    </message>
+    <translation>အက်ပ် ပရောက်စီ</translation>
+        </message>
     <message>
-        <location filename="../proxy.cpp" line="535"/>
+        <location filename="../proxy.cpp" line="539" />
         <source>APT Proxy</source>
-        <translation>APT Proxy</translation>
         <extra-contents_path>/Proxy/APT Proxy</extra-contents_path>
-    </message>
+    <translation>APT ပရောက်စီ</translation>
+        </message>
     <message>
-        <location filename="../proxy.cpp" line="536"/>
-        <location filename="../proxy.cpp" line="1271"/>
+        <location filename="../proxy.cpp" line="540" />
+        <location filename="../proxy.cpp" line="1275" />
         <source>Open</source>
-        <translation>On</translation>
+        <translation>ဖွင့်မည်</translation>
     </message>
     <message>
-        <location filename="../proxy.cpp" line="537"/>
+        <location filename="../proxy.cpp" line="541" />
         <source>Http Address : </source>
-        <translation>Http Address: </translation>
+        <translation>Http လိပ်စာ:</translation>
     </message>
     <message>
-        <source>Server Address : </source>
-        <translation type="vanished">服务器地址： </translation>
-    </message>
-    <message>
-        <location filename="../proxy.cpp" line="538"/>
-        <location filename="../proxy.cpp" line="540"/>
+        <location filename="../proxy.cpp" line="542" />
+        <location filename="../proxy.cpp" line="544" />
         <source>Port : </source>
-        <translation>Port: </translation>
+        <translation>ပေါ့တ်: </translation>
     </message>
     <message>
-        <location filename="../proxy.cpp" line="539"/>
+        <location filename="../proxy.cpp" line="543" />
         <source>Https Address : </source>
-        <translation>Https Address: </translation>
+        <translation>Https လိပ်စာ:</translation>
     </message>
     <message>
-        <location filename="../proxy.cpp" line="541"/>
+        <location filename="../proxy.cpp" line="545" />
         <source>Edit</source>
-        <translation>Edit</translation>
+        <translation>တည်းဖြတ်မည်</translation>
     </message>
     <message>
-        <location filename="../proxy.cpp" line="716"/>
+        <location filename="../proxy.cpp" line="720" />
         <source>The APT proxy has been turned off and needs to be restarted to take effect</source>
-        <translation>APT proxy is disabled, a restart is required to take effect</translation>
+        <translation>APT ပရောက်စီကို ပိတ်ထားပါသည်၊ အသက်ဝင်စေရန် ပြန်လည်စတင်ရန် လိုအပ်ပါသည်</translation>
     </message>
     <message>
-        <location filename="../proxy.cpp" line="717"/>
-        <location filename="../proxy.cpp" line="1048"/>
+        <location filename="../proxy.cpp" line="721" />
+        <location filename="../proxy.cpp" line="1052" />
         <source>Reboot Later</source>
-        <translation>Restart Later</translation>
+        <translation>နောက်မှ ပြန်လည်စတင်မည်</translation>
     </message>
     <message>
-        <location filename="../proxy.cpp" line="718"/>
-        <location filename="../proxy.cpp" line="1049"/>
+        <location filename="../proxy.cpp" line="722" />
+        <location filename="../proxy.cpp" line="1053" />
         <source>Reboot Now</source>
-        <translation>Restart Now</translation>
+        <translation>ချက်ချင်း ပြန်လည်စတင်မည်</translation>
     </message>
     <message>
-        <location filename="../proxy.cpp" line="1047"/>
+        <location filename="../proxy.cpp" line="1051" />
         <source>The system needs to be restarted to set the APT proxy, whether to reboot</source>
-        <translation>Setting APT proxy requires a system restart to take effect. Restart now?</translation>
+        <translation>APT ပရောက်စီကို သတ်မှတ်ပြီးနောက် အသက်ဝင်စေရန် စနစ်ကို ပြန်လည်စတင်ရန် လိုအပ်ပါသည်၊ စနစ်ကို ပြန်လည်စတင်မလား</translation>
     </message>
     <message>
-        <location filename="../proxy.cpp" line="1284"/>
+        <location filename="../proxy.cpp" line="1288" />
         <source>Proxy type</source>
-        <translation>Proxy Type</translation>
+        <translation>ပရောက်စီ အမျိုးအစား</translation>
     </message>
     <message>
-        <location filename="../proxy.cpp" line="1301"/>
+        <location filename="../proxy.cpp" line="1305" />
         <source>IP address</source>
-        <translation>IP Address</translation>
+        <translation>IP လိပ်စာ</translation>
     </message>
     <message>
-        <location filename="../proxy.cpp" line="1307"/>
-        <location filename="../proxy.cpp" line="1337"/>
+        <location filename="../proxy.cpp" line="1311" />
+        <location filename="../proxy.cpp" line="1341" />
         <source>Required</source>
-        <translation>Required</translation>
+        <translation>မဖြစ်မနေ ဖြည့်ရမည်</translation>
     </message>
     <message>
-        <location filename="../proxy.cpp" line="1327"/>
+        <location filename="../proxy.cpp" line="1331" />
         <source>Invalid IP Address</source>
-        <translation>Invalid IP address</translation>
+        <translation>မမှန်ကန်သော IP လိပ်စာ</translation>
     </message>
     <message>
-        <location filename="../proxy.cpp" line="1348"/>
+        <location filename="../proxy.cpp" line="1352" />
         <source>Username</source>
-        <translation>Username</translation>
+        <translation>အသုံးပြုသူအမည်</translation>
     </message>
     <message>
-        <location filename="../proxy.cpp" line="1351"/>
-        <location filename="../proxy.cpp" line="1365"/>
+        <location filename="../proxy.cpp" line="1355" />
+        <location filename="../proxy.cpp" line="1369" />
         <source>Optional</source>
-        <translation>Optional</translation>
+        <translation>ရွေးချယ်နိုင်သည်</translation>
     </message>
     <message>
-        <location filename="../proxy.cpp" line="1361"/>
+        <location filename="../proxy.cpp" line="1365" />
         <source>Password</source>
-        <translation>Password</translation>
+        <translation>စကားဝှက်</translation>
     </message>
     <message>
-        <location filename="../proxy.cpp" line="1384"/>
+        <location filename="../proxy.cpp" line="1388" />
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>ပယ်ဖျက်မည်</translation>
     </message>
     <message>
-        <location filename="../proxy.cpp" line="1385"/>
+        <location filename="../proxy.cpp" line="1389" />
         <source>Save</source>
-        <translation>Save</translation>
+        <translation>သိမ်းဆည်းမည်</translation>
     </message>
     <message>
-        <location filename="../proxy.cpp" line="1457"/>
+        <location filename="../proxy.cpp" line="1461" />
         <source>The following applications are allowed to use this configuration:</source>
-        <translation>Allow the following applications to use this configuration:</translation>
+        <translation>အောက်ပါ အက်ပ်များအား ဤဖွဲ့စည်းမှုပုံစံကို အသုံးပြုခွင့်ပေးမည်:</translation>
     </message>
 </context>
 </TS>

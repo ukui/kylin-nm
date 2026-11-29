@@ -62,11 +62,14 @@ TRANSLATIONS += \
         translations/vi.ts \
         translations/th.ts \
         translations/ms.ts \
-        translations/bo.ts\
+        translations/bo.ts \
         translations/bo_CN.ts \
         translations/ko_KP.ts \
         translations/khb_CN.ts \
-        translations/ar.ts
+        translations/ar.ts \
+        translations/id.ts \
+        translations/lo.ts \
+        translations/my.ts
 
 CONFIG(release, debug|release) {
     !system($$PWD/translate_generation.sh): error("Failed to generate translation")

@@ -100,11 +100,14 @@ TRANSLATIONS += \
         translations/kylin-nm_fr.ts \
         translations/kylin-nm_es.ts \
         translations/kylin-nm_de.ts \
-        translations/kylin-nm_th.ts\
-        translations/kylin-nm_vi.ts\
-        translations/kylin-nm_ms.ts\
-        translations/kylin-nm_bo.ts\
+        translations/kylin-nm_th.ts \
+        translations/kylin-nm_vi.ts \
+        translations/kylin-nm_ms.ts \
+        translations/kylin-nm_bo.ts \
         translations/kylin-nm_bo_CN.ts \
         translations/kylin-nm_ko_KP.ts \
         translations/kylin-nm_khb_CN.ts \
-        translations/kylin-nm_ar.ts
+        translations/kylin-nm_ar.ts \
+        translations/kylin-nm_id.ts \
+        translations/kylin-nm_lo.ts \
+        translations/kylin-nm_my.ts

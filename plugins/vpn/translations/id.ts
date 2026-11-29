@@ -4,20 +4,18 @@
 <context>
     <name>AddNetBtn</name>
     <message>
-        <location filename="../../component/AddBtn/addnetbtn.cpp" line="44"/>
+        <location filename="../../component/AddBtn/addnetbtn.cpp" line="44" />
         <source>Add Others</source>
-        <translation>Gabung ke jaringan lain</translation>
-    </message>
+        <translation type="unfinished" /></message>
     <message>
-        <location filename="../../component/AddBtn/addnetbtn.cpp" line="48"/>
+        <location filename="../../component/AddBtn/addnetbtn.cpp" line="48" />
         <source>Add WiredNetork</source>
-        <translation>Tambah jaringan berkabel</translation>
-    </message>
+        <translation type="unfinished" /></message>
 </context>
 <context>
     <name>ItemFrame</name>
     <message>
-        <location filename="../itemframe.cpp" line="40"/>
+        <location filename="../itemframe.cpp" line="40" />
         <source>Add VPN</source>
         <translation>Tambah VPN</translation>
     </message>
@@ -25,38 +23,36 @@
 <context>
     <name>Vpn</name>
     <message>
-        <location filename="../vpn.ui" line="53"/>
-        <location filename="../vpn.cpp" line="70"/>
+        <location filename="../vpn.ui" line="53" />
+        <location filename="../vpn.cpp" line="70" />
         <source>VPN</source>
-        <translation></translation>
-    </message>
+        <translation type="unfinished" /></message>
     <message>
-        <location filename="../vpn.ui" line="68"/>
+        <location filename="../vpn.ui" line="68" />
         <source>import</source>
-        <translation></translation>
-    </message>
+        <translation type="unfinished" /></message>
     <message>
-        <location filename="../vpn.cpp" line="159"/>
-        <location filename="../vpn.cpp" line="291"/>
+        <location filename="../vpn.cpp" line="159" />
+        <location filename="../vpn.cpp" line="291" />
         <source>Show on Taskbar</source>
-        <translation>Tampilkan ikon di bilah tugas</translation>
         <extra-contents_path>/Vpn/Show on Taskbar</extra-contents_path>
-    </message>
+    <translation>Tampilkan ikon di bilah tugas</translation>
+        </message>
     <message>
-        <location filename="../vpn.cpp" line="293"/>
+        <location filename="../vpn.cpp" line="293" />
         <source>Add VPN</source>
-        <translation>Tambah sambungan VPN</translation>
         <extra-contents_path>/Vpn/Add VPN</extra-contents_path>
-    </message>
+    <translation>Tambah sambungan VPN</translation>
+        </message>
     <message>
-        <location filename="../vpn.cpp" line="374"/>
-        <location filename="../vpn.cpp" line="490"/>
+        <location filename="../vpn.cpp" line="374" />
+        <location filename="../vpn.cpp" line="490" />
         <source>connected</source>
         <translation>Tersambung</translation>
     </message>
     <message>
-        <location filename="../vpn.cpp" line="376"/>
-        <location filename="../vpn.cpp" line="500"/>
+        <location filename="../vpn.cpp" line="376" />
+        <location filename="../vpn.cpp" line="500" />
         <source>not connected</source>
         <translation>Tidak tersambung</translation>
     </message>
@@ -64,19 +60,19 @@
 <context>
     <name>VpnItem</name>
     <message>
-        <location filename="../vpnitem.cpp" line="60"/>
+        <location filename="../vpnitem.cpp" line="60" />
         <source>Delete</source>
         <translation>Hapus</translation>
     </message>
     <message>
-        <location filename="../vpnitem.cpp" line="117"/>
-        <location filename="../vpnitem.cpp" line="130"/>
+        <location filename="../vpnitem.cpp" line="117" />
+        <location filename="../vpnitem.cpp" line="130" />
         <source>Disconnect</source>
         <translation>Putuskan</translation>
     </message>
     <message>
-        <location filename="../vpnitem.cpp" line="119"/>
-        <location filename="../vpnitem.cpp" line="128"/>
+        <location filename="../vpnitem.cpp" line="119" />
+        <location filename="../vpnitem.cpp" line="128" />
         <source>Connect</source>
         <translation>Sambungan</translation>
     </message>

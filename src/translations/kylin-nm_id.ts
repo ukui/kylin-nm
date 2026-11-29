@@ -2,55 +2,24 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="id" sourcelanguage="en">
 <context>
-    <name>ConfForm</name>
-    <message>
-        <source>Manual</source>
-        <translation type="obsolete">手动</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>kylin-nm</source>
-        <translation type="obsolete">网络工具</translation>
-    </message>
-    <message>
-        <source>kylin network applet desktop message</source>
-        <translation type="obsolete">网络提示消息</translation>
-    </message>
-    <message>
-        <source>Will check the IP address conflict</source>
-        <translation type="vanished">正在检测ip地址冲突</translation>
-    </message>
-    <message>
-        <source>IPv4 address conflict, Please change IP</source>
-        <translation type="vanished">ip地址冲突，请更改ip</translation>
-    </message>
-    <message>
-        <source>IPv6 address conflict, Please change IP</source>
-        <translation type="obsolete">ip地址冲突，请更改ip {6 ?}</translation>
-    </message>
-</context>
-<context>
     <name>ConfigPage</name>
     <message>
-        <location filename="../frontend/netdetails/configpage.cpp" line="60"/>
+        <location filename="../frontend/netdetails/configpage.cpp" line="60" />
         <source>Network profile type</source>
-        <translation>Tipe profil konfigurasi jaringan</translation>
+        <translation>Jenis berkas konfigurasi jaringan</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/configpage.cpp" line="63"/>
+        <location filename="../frontend/netdetails/configpage.cpp" line="63" />
         <source>Public(recommended)  Devices on the network cannot discover this computer. Generally, it is suitable for networks in public places, such as airports or coffee shops, etc.</source>
-        <translation>Umum (disarankan) Perangkat dalam jaringan tidak dapat menemukan komputer ini. Umumnya cocok untuk jaringan di tempat umum seperti bandara atau kedai kopi, dll.</translation>
+        <translation>Publik (Direkomendasikan) Perangkat di jaringan tidak dapat menemukan komputer ini. Umumnya berlaku untuk jaringan di tempat umum, seperti bandara atau kedai kopi, dll.</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/configpage.cpp" line="67"/>
+        <location filename="../frontend/netdetails/configpage.cpp" line="67" />
         <source>Private  Devices on the network can discover this computer. Generally applicable to a network at home or work where you know and trust the individuals and devices on the network.</source>
-        <translation>Perangkat dalam jaringan pribadi dapat menemukan komputer ini. Umumnya berlaku untuk jaringan di rumah atau tempat kerja, Anda mengenal dan mempercayai individu serta perangkat dalam jaringan tersebut.</translation>
+        <translation>Privat  Perangkat di jaringan dapat menemukan komputer ini. Umumnya berlaku untuk jaringan di rumah atau tempat kerja, Anda mengenal dan memercayai orang serta perangkat di jaringan.</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/configpage.cpp" line="71"/>
+        <location filename="../frontend/netdetails/configpage.cpp" line="71" />
         <source>Config firewall and security settings</source>
         <translation>Konfigurasikan firewall dan pengaturan keamanan</translation>
     </message>
@@ -58,529 +27,271 @@
 <context>
     <name>ConnectivityPage</name>
     <message>
-        <location filename="../frontend/connectivity/connectivitypage.cpp" line="48"/>
+        <location filename="../frontend/connectivity/connectivitypage.cpp" line="48" />
         <source>Network connectivity detection</source>
-        <translation>Deteksi konektivitas jaringan</translation>
+        <translation>Pemeriksaan konektivitas jaringan</translation>
     </message>
     <message>
-        <location filename="../frontend/connectivity/connectivitypage.cpp" line="79"/>
+        <location filename="../frontend/connectivity/connectivitypage.cpp" line="79" />
         <source>If access to the Internet is restricted, please switch the network IP connectivity detection method and try again.</source>
-        <translation>Jika akses ke Internet terbatas, silakan ubah metode deteksi konektivitas IP jaringan dan coba lagi.</translation>
+        <translation>Jika akses Internet terbatas, silakan alihkan metode pemeriksaan konektivitas IP jaringan lalu coba lagi.</translation>
     </message>
     <message>
-        <location filename="../frontend/connectivity/connectivitypage.cpp" line="88"/>
+        <location filename="../frontend/connectivity/connectivitypage.cpp" line="88" />
         <source>Public network (default)</source>
-        <translation>Internet (default)</translation>
+        <translation>Internet (bawaan)</translation>
     </message>
     <message>
-        <location filename="../frontend/connectivity/connectivitypage.cpp" line="90"/>
+        <location filename="../frontend/connectivity/connectivitypage.cpp" line="90" />
         <source>Local area network (intranet)</source>
-        <translation>LAN (intranet)</translation>
+        <translation>Jaringan area lokal (intranet)</translation>
     </message>
     <message>
-        <location filename="../frontend/connectivity/connectivitypage.cpp" line="109"/>
+        <location filename="../frontend/connectivity/connectivitypage.cpp" line="109" />
         <source>Confirm</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../frontend/connectivity/connectivitypage.cpp" line="209"/>
+        <location filename="../frontend/connectivity/connectivitypage.cpp" line="209" />
         <source>The network is connected and can access the Internet normally.</source>
         <translation>Jaringan terhubung, dapat mengakses Internet secara normal.</translation>
     </message>
     <message>
-        <location filename="../frontend/connectivity/connectivitypage.cpp" line="214"/>
+        <location filename="../frontend/connectivity/connectivitypage.cpp" line="214" />
         <source>The network is connected and access to the Internet is restricted.</source>
-        <translation>Jaringan terhubung, akses ke Internet dibatasi.</translation>
+        <translation>Jaringan terhubung, akses Internet terbatas.</translation>
     </message>
     <message>
-        <location filename="../frontend/connectivity/connectivitypage.cpp" line="225"/>
+        <location filename="../frontend/connectivity/connectivitypage.cpp" line="225" />
         <source>Please enter the local area network (intranet) detection address</source>
-        <translation>Silakan masukkan alamat deteksi LAN (intranet)</translation>
+        <translation>Masukkan alamat pemeriksaan jaringan area lokal (intranet)</translation>
     </message>
     <message>
-        <location filename="../frontend/connectivity/connectivitypage.cpp" line="244"/>
+        <location filename="../frontend/connectivity/connectivitypage.cpp" line="244" />
         <source>Format error</source>
-        <translation>Format Salah</translation>
-    </message>
-</context>
-<context>
-    <name>CopyButton</name>
-    <message>
-        <source>Copied successfully</source>
-        <translation type="vanished">复制成功</translation>
-    </message>
-    <message>
-        <source>Copied successfully!</source>
-        <translation type="vanished">复制成功！</translation>
-    </message>
-    <message>
-        <source>Copy all</source>
-        <translation type="vanished">复制全部</translation>
+        <translation>Format salah</translation>
     </message>
 </context>
 <context>
     <name>CreatNetPage</name>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="95"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="101" />
         <source>Connection Name</source>
         <translation>Nama jaringan</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="96"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="102" />
         <source>IPv4Config</source>
         <translation>Konfigurasi IPv4</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="97"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="103" />
         <source>Address</source>
         <translation>Alamat IPv4</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="98"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="104" />
         <source>Netmask</source>
         <translation>Subnet mask</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="99"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="105" />
         <source>Default Gateway</source>
-        <translation>Gateway Default</translation>
+        <translation>Gateway bawaan</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="152"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="158" />
         <source>Connection name is empty or invalid</source>
         <translation>Nama jaringan kosong atau tidak valid</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="159"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="165" />
         <source>IPv4 address is empty or invalid</source>
-        <translation>Alamat Ipv4 kosong atau ilegal</translation>
+        <translation>Alamat IPv4 kosong atau tidak valid</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="165"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="171" />
         <source>IPv4 netMask is empty or invalid</source>
         <translation>Subnet mask IPv4 kosong atau tidak valid</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="171"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="177" />
         <source>IPv4 gateway is empty or invalid</source>
         <translation>Gateway IPv4 kosong atau tidak valid</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="236"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="242" />
         <source> </source>
-        <translation> </translation>
-    </message>
+        <translation type="unfinished" /></message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="335"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="341" />
         <source>Address conflict</source>
         <translation>Konflik alamat</translation>
     </message>
     <message>
-        <source>Prefs DNS</source>
-        <translation type="vanished">首选 DNS</translation>
-    </message>
-    <message>
-        <source>Alternative DNS</source>
-        <translation type="vanished">备选 DNS</translation>
-    </message>
-    <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="117"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="123" />
         <source>Auto(DHCP)</source>
         <translation>Otomatis (DHCP)</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="118"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="124" />
         <source>Manual</source>
         <translation>Manual</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="195"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="201" />
         <source>Invalid address</source>
         <translation>Alamat IP tidak valid</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="213"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="219" />
         <source>Invalid subnet mask</source>
         <translation>Subnet mask tidak valid</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="234"/>
-        <location filename="../frontend/netdetails/creatnetpage.cpp" line="235"/>
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="240" />
+        <location filename="../frontend/netdetails/creatnetpage.cpp" line="241" />
         <source>Required</source>
-        <translation>Harus diisi</translation>
+        <translation>Wajib diisi</translation>
     </message>
 </context>
 <context>
     <name>DetailPage</name>
     <message>
-        <location filename="../frontend/netdetails/detailpage.cpp" line="287"/>
+        <location filename="../frontend/netdetails/detailpage.cpp" line="287" />
         <source>Auto Connection</source>
-        <translation>Hubungkan otomatis</translation>
+        <translation>Sambung otomatis</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/detailpage.cpp" line="241"/>
-        <location filename="../frontend/netdetails/detailpage.cpp" line="340"/>
+        <location filename="../frontend/netdetails/detailpage.cpp" line="241" />
+        <location filename="../frontend/netdetails/detailpage.cpp" line="340" />
         <source>SSID:</source>
-        <translation>SSID:</translation>
+        <translation>SSID：</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/detailpage.cpp" line="151"/>
+        <location filename="../frontend/netdetails/detailpage.cpp" line="151" />
         <source>Copied successfully!</source>
-        <translation>Berhasil menyalin!</translation>
+        <translation>Berhasil disalin!</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/detailpage.cpp" line="212"/>
+        <location filename="../frontend/netdetails/detailpage.cpp" line="212" />
         <source>Copy all</source>
         <translation>Salin semua</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/detailpage.cpp" line="232"/>
+        <location filename="../frontend/netdetails/detailpage.cpp" line="232" />
         <source>Please input SSID:</source>
-        <translation>Silakan masukkan SSID:</translation>
+        <translation>Masukkan SSID:</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/detailpage.cpp" line="245"/>
-        <location filename="../frontend/netdetails/detailpage.cpp" line="341"/>
+        <location filename="../frontend/netdetails/detailpage.cpp" line="245" />
+        <location filename="../frontend/netdetails/detailpage.cpp" line="341" />
         <source>Protocol:</source>
         <translation>Protokol:</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/detailpage.cpp" line="249"/>
-        <location filename="../frontend/netdetails/detailpage.cpp" line="342"/>
+        <location filename="../frontend/netdetails/detailpage.cpp" line="249" />
+        <location filename="../frontend/netdetails/detailpage.cpp" line="342" />
         <source>Security Type:</source>
         <translation>Jenis keamanan:</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/detailpage.cpp" line="253"/>
-        <location filename="../frontend/netdetails/detailpage.cpp" line="343"/>
+        <location filename="../frontend/netdetails/detailpage.cpp" line="253" />
+        <location filename="../frontend/netdetails/detailpage.cpp" line="343" />
         <source>Hz:</source>
-        <translation>Pita Frekuensi Jaringan:</translation>
+        <translation>Pita jaringan:</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/detailpage.cpp" line="257"/>
-        <location filename="../frontend/netdetails/detailpage.cpp" line="344"/>
+        <location filename="../frontend/netdetails/detailpage.cpp" line="257" />
+        <location filename="../frontend/netdetails/detailpage.cpp" line="344" />
         <source>Chan:</source>
         <translation>Saluran jaringan:</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/detailpage.cpp" line="261"/>
-        <location filename="../frontend/netdetails/detailpage.cpp" line="345"/>
+        <location filename="../frontend/netdetails/detailpage.cpp" line="261" />
+        <location filename="../frontend/netdetails/detailpage.cpp" line="345" />
         <source>BandWidth:</source>
         <translation>Bandwidth:</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/detailpage.cpp" line="277"/>
-        <location filename="../frontend/netdetails/detailpage.cpp" line="348"/>
+        <location filename="../frontend/netdetails/detailpage.cpp" line="277" />
+        <location filename="../frontend/netdetails/detailpage.cpp" line="348" />
         <source>IPv6:</source>
-        <translation>Alamat IPv6:</translation>
+        <translation>Alamat IPv6 tautan lokal:</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/detailpage.cpp" line="265"/>
-        <location filename="../frontend/netdetails/detailpage.cpp" line="346"/>
+        <location filename="../frontend/netdetails/detailpage.cpp" line="265" />
+        <location filename="../frontend/netdetails/detailpage.cpp" line="346" />
         <source>IPv4:</source>
         <translation>Alamat IPv4:</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/detailpage.cpp" line="271"/>
-        <location filename="../frontend/netdetails/detailpage.cpp" line="347"/>
+        <location filename="../frontend/netdetails/detailpage.cpp" line="271" />
+        <location filename="../frontend/netdetails/detailpage.cpp" line="347" />
         <source>IPv4 DNS:</source>
         <translation>Server DNS IPv4:</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/detailpage.cpp" line="281"/>
-        <location filename="../frontend/netdetails/detailpage.cpp" line="349"/>
+        <location filename="../frontend/netdetails/detailpage.cpp" line="281" />
+        <location filename="../frontend/netdetails/detailpage.cpp" line="349" />
         <source>Mac:</source>
         <translation>Alamat fisik:</translation>
     </message>
 </context>
 <context>
-    <name>DlgHideWifi</name>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>Connect</source>
-        <translation type="obsolete">连接</translation>
-    </message>
-    <message>
-        <source>None</source>
-        <translation type="obsolete">无</translation>
-    </message>
-</context>
-<context>
-    <name>DlgHideWifiEapFast</name>
-    <message>
-        <source>Username</source>
-        <translation type="obsolete">用户名</translation>
-    </message>
-    <message>
-        <source>Password</source>
-        <translation type="obsolete">密钥</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>Connect</source>
-        <translation type="obsolete">连接</translation>
-    </message>
-    <message>
-        <source>None</source>
-        <translation type="obsolete">无</translation>
-    </message>
-</context>
-<context>
-    <name>DlgHideWifiEapLeap</name>
-    <message>
-        <source>Username</source>
-        <translation type="obsolete">用户名</translation>
-    </message>
-    <message>
-        <source>Password</source>
-        <translation type="obsolete">密钥</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>Connect</source>
-        <translation type="obsolete">连接</translation>
-    </message>
-    <message>
-        <source>None</source>
-        <translation type="obsolete">无</translation>
-    </message>
-</context>
-<context>
-    <name>DlgHideWifiEapPeap</name>
-    <message>
-        <source>Domain</source>
-        <translation type="obsolete">域</translation>
-    </message>
-    <message>
-        <source>Username</source>
-        <translation type="obsolete">用户名</translation>
-    </message>
-    <message>
-        <source>Password</source>
-        <translation type="obsolete">密钥</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>Connect</source>
-        <translation type="obsolete">连接</translation>
-    </message>
-    <message>
-        <source>None</source>
-        <translation type="obsolete">无</translation>
-    </message>
-</context>
-<context>
-    <name>DlgHideWifiEapPwd</name>
-    <message>
-        <source>Username</source>
-        <translation type="obsolete">用户名</translation>
-    </message>
-    <message>
-        <source>Password</source>
-        <translation type="obsolete">密钥</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>Connect</source>
-        <translation type="obsolete">连接</translation>
-    </message>
-    <message>
-        <source>None</source>
-        <translation type="obsolete">无</translation>
-    </message>
-</context>
-<context>
-    <name>DlgHideWifiEapTTLS</name>
-    <message>
-        <source>Domain</source>
-        <translation type="obsolete">域</translation>
-    </message>
-    <message>
-        <source>Username</source>
-        <translation type="obsolete">用户名</translation>
-    </message>
-    <message>
-        <source>Password</source>
-        <translation type="obsolete">密钥</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>Connect</source>
-        <translation type="obsolete">连接</translation>
-    </message>
-    <message>
-        <source>None</source>
-        <translation type="obsolete">无</translation>
-    </message>
-</context>
-<context>
-    <name>DlgHideWifiEapTls</name>
-    <message>
-        <source>Identity</source>
-        <translation type="obsolete">匿名身份</translation>
-    </message>
-    <message>
-        <source>Domain</source>
-        <translation type="obsolete">域</translation>
-    </message>
-    <message>
-        <source>User certificate</source>
-        <translation type="obsolete">用户证书</translation>
-    </message>
-    <message>
-        <source>User private key</source>
-        <translation type="obsolete">用户私钥</translation>
-    </message>
-    <message>
-        <source>User key password</source>
-        <translation type="obsolete">用户密钥密码</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>Connect</source>
-        <translation type="obsolete">连接</translation>
-    </message>
-    <message>
-        <source>None</source>
-        <translation type="obsolete">无</translation>
-    </message>
-</context>
-<context>
-    <name>DlgHideWifiLeap</name>
-    <message>
-        <source>Username</source>
-        <translation type="obsolete">用户名</translation>
-    </message>
-    <message>
-        <source>Password</source>
-        <translation type="obsolete">密钥</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>Connect</source>
-        <translation type="obsolete">连接</translation>
-    </message>
-    <message>
-        <source>None</source>
-        <translation type="obsolete">无</translation>
-    </message>
-</context>
-<context>
-    <name>DlgHideWifiWep</name>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>Connect</source>
-        <translation type="obsolete">连接</translation>
-    </message>
-    <message>
-        <source>None</source>
-        <translation type="obsolete">无</translation>
-    </message>
-</context>
-<context>
-    <name>DlgHideWifiWpa</name>
-    <message>
-        <source>Password</source>
-        <translation type="obsolete">密钥</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>Connect</source>
-        <translation type="obsolete">连接</translation>
-    </message>
-    <message>
-        <source>None</source>
-        <translation type="obsolete">无</translation>
-    </message>
-</context>
-<context>
     <name>DnsSettingWidget</name>
     <message>
-        <location filename="../frontend/netdetails/dnssettingwidget.cpp" line="51"/>
+        <location filename="../frontend/netdetails/dnssettingwidget.cpp" line="51" />
         <source>DNS Server Advanced Settings</source>
         <translation>Konfigurasi lanjutan server DNS</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/dnssettingwidget.cpp" line="54"/>
+        <location filename="../frontend/netdetails/dnssettingwidget.cpp" line="54" />
         <source>Tactic</source>
         <translation>Kebijakan</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/dnssettingwidget.cpp" line="57"/>
+        <location filename="../frontend/netdetails/dnssettingwidget.cpp" line="57" />
         <source>Timeout</source>
-        <translation>Waktu habis</translation>
+        <translation>Batas waktu</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/dnssettingwidget.cpp" line="60"/>
+        <location filename="../frontend/netdetails/dnssettingwidget.cpp" line="60" />
         <source>Retry Count</source>
-        <translation>Jumlah percobaan</translation>
+        <translation>Jumlah percobaan ulang</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/dnssettingwidget.cpp" line="63"/>
+        <location filename="../frontend/netdetails/dnssettingwidget.cpp" line="63" />
         <source>order</source>
         <translation>Urutan</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/dnssettingwidget.cpp" line="64"/>
+        <location filename="../frontend/netdetails/dnssettingwidget.cpp" line="64" />
         <source>rotate</source>
         <translation>Acak</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/dnssettingwidget.cpp" line="65"/>
+        <location filename="../frontend/netdetails/dnssettingwidget.cpp" line="65" />
         <source>concurrency</source>
         <translation>Konkuren</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/dnssettingwidget.cpp" line="70"/>
+        <location filename="../frontend/netdetails/dnssettingwidget.cpp" line="70" />
         <source> s</source>
-        <translation> detik</translation>
+        <translation> Detik</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/dnssettingwidget.cpp" line="76"/>
+        <location filename="../frontend/netdetails/dnssettingwidget.cpp" line="76" />
         <source> times</source>
-        <translation> kali</translation>
+        <translation> Kali</translation>
     </message>
     <message>
-        <source>Close</source>
-        <translation type="vanished">关闭</translation>
-    </message>
-    <message>
-        <location filename="../frontend/netdetails/dnssettingwidget.cpp" line="83"/>
+        <location filename="../frontend/netdetails/dnssettingwidget.cpp" line="83" />
         <source>Cancel</source>
         <translation>Batal</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/dnssettingwidget.cpp" line="86"/>
+        <location filename="../frontend/netdetails/dnssettingwidget.cpp" line="86" />
         <source>Confirm</source>
         <translation>OK</translation>
     </message>
@@ -588,74 +299,50 @@
 <context>
     <name>EnterpriseWlanDialog</name>
     <message>
-        <source>Connect Enterprise WLAN</source>
-        <translation type="vanished">连接企业网</translation>
-    </message>
-    <message>
-        <source>Close</source>
-        <translation type="vanished">关闭</translation>
-    </message>
-    <message>
-        <location filename="../frontend/enterprise-wlan/enterprisewlandialog.cpp" line="103"/>
+        <location filename="../frontend/enterprise-wlan/enterprisewlandialog.cpp" line="103" />
         <source>Wi-Fi network requires authentication</source>
         <translation>Jaringan Wi-Fi memerlukan autentikasi</translation>
     </message>
     <message>
-        <location filename="../frontend/enterprise-wlan/enterprisewlandialog.cpp" line="108"/>
-        <source>Access to Wi-Fi network &quot;</source>
+        <location filename="../frontend/enterprise-wlan/enterprisewlandialog.cpp" line="108" />
+        <source>Access to Wi-Fi network "</source>
         <translation>Akses jaringan Wi-Fi</translation>
     </message>
     <message>
-        <location filename="../frontend/enterprise-wlan/enterprisewlandialog.cpp" line="110"/>
-        <source>&quot; requires a password or encryption key.</source>
+        <location filename="../frontend/enterprise-wlan/enterprisewlandialog.cpp" line="110" />
+        <source>" requires a password or encryption key.</source>
         <translation>Memerlukan kata sandi atau kunci enkripsi.</translation>
     </message>
     <message>
-        <location filename="../frontend/enterprise-wlan/enterprisewlandialog.cpp" line="141"/>
+        <location filename="../frontend/enterprise-wlan/enterprisewlandialog.cpp" line="141" />
         <source>Cancel</source>
         <translation>Batal</translation>
     </message>
     <message>
-        <location filename="../frontend/enterprise-wlan/enterprisewlandialog.cpp" line="142"/>
+        <location filename="../frontend/enterprise-wlan/enterprisewlandialog.cpp" line="142" />
         <source>Connect</source>
-        <translation>Hubungkan</translation>
+        <translation>Sambungan</translation>
     </message>
 </context>
 <context>
     <name>FirewallDialog</name>
     <message>
-        <source>Allow your computer to be discovered by other computers and devices on this network？</source>
-        <translation type="vanished">是否允许你的电脑被此网络上的其他电脑和设备发现？</translation>
-    </message>
-    <message>
-        <source>It is recommended that you enable this feature on your home and work networks rather than public networks.</source>
-        <translation type="vanished">建议你在家庭和工作网络上而非公共网络上启用此功能。</translation>
-    </message>
-    <message>
-        <source>Yse</source>
-        <translation type="vanished">是</translation>
-    </message>
-    <message>
-        <source>No</source>
-        <translation type="vanished">否</translation>
-    </message>
-    <message>
-        <location filename="../frontend/networkmode/firewalldialog.cpp" line="95"/>
+        <location filename="../frontend/networkmode/firewalldialog.cpp" line="95" />
         <source>Allow other devices on this network to discover this computer?</source>
-        <translation>Apakah perangkat lain di jaringan ini boleh menemukan komputer ini?</translation>
+        <translation>Izinkan perangkat lain di jaringan ini menemukan komputer ini?</translation>
     </message>
     <message>
-        <location filename="../frontend/networkmode/firewalldialog.cpp" line="97"/>
+        <location filename="../frontend/networkmode/firewalldialog.cpp" line="97" />
         <source>It is not recommended to enable this feature on public networks</source>
         <translation>Tidak disarankan untuk mengaktifkan fitur ini di jaringan publik</translation>
     </message>
     <message>
-        <location filename="../frontend/networkmode/firewalldialog.cpp" line="99"/>
+        <location filename="../frontend/networkmode/firewalldialog.cpp" line="99" />
         <source>Not allowed (recommended)</source>
-        <translation>Tidak diizinkan (disarankan)</translation>
+        <translation>Jangan izinkan (disarankan)</translation>
     </message>
     <message>
-        <location filename="../frontend/networkmode/firewalldialog.cpp" line="100"/>
+        <location filename="../frontend/networkmode/firewalldialog.cpp" line="100" />
         <source>Allowed</source>
         <translation>Izinkan</translation>
     </message>
@@ -663,76 +350,68 @@
 <context>
     <name>Ipv4Page</name>
     <message>
-        <location filename="../frontend/netdetails/ipv4page.cpp" line="68"/>
+        <location filename="../frontend/netdetails/ipv4page.cpp" line="68" />
         <source>IPv4Config</source>
         <translation>Konfigurasi IPv4</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/ipv4page.cpp" line="69"/>
+        <location filename="../frontend/netdetails/ipv4page.cpp" line="69" />
         <source>Address</source>
         <translation>Alamat</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/ipv4page.cpp" line="70"/>
+        <location filename="../frontend/netdetails/ipv4page.cpp" line="70" />
         <source>Netmask</source>
         <translation>Subnet mask</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/ipv4page.cpp" line="71"/>
+        <location filename="../frontend/netdetails/ipv4page.cpp" line="71" />
         <source>Default Gateway</source>
         <translation>Gateway bawaan</translation>
     </message>
     <message>
-        <source>Prefs DNS</source>
-        <translation type="vanished">首选 DNS</translation>
-    </message>
-    <message>
-        <source>Alternative DNS</source>
-        <translation type="vanished">备选 DNS</translation>
-    </message>
-    <message>
-        <location filename="../frontend/netdetails/ipv4page.cpp" line="121"/>
+        <location filename="../frontend/netdetails/ipv4page.cpp" line="121" />
         <source>Auto(DHCP)</source>
         <translation>Otomatis</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/ipv4page.cpp" line="122"/>
+        <location filename="../frontend/netdetails/ipv4page.cpp" line="122" />
         <source>Manual</source>
         <translation>Manual</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/ipv4page.cpp" line="244"/>
+        <location filename="../frontend/netdetails/ipv4page.cpp" line="244" />
         <source>IPv4 address is empty or invalid</source>
-        <translation>Alamat IPv4 kosong atau ilegal</translation>
+        <translation>Alamat IPv4 kosong atau tidak valid</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/ipv4page.cpp" line="250"/>
+        <location filename="../frontend/netdetails/ipv4page.cpp" line="250" />
         <source>IPv4 netMask is empty or invalid</source>
         <translation>Subnet mask IPv4 kosong atau tidak valid</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/ipv4page.cpp" line="256"/>
+        <location filename="../frontend/netdetails/ipv4page.cpp" line="256" />
         <source>IPv4 gateway is empty or invalid</source>
-        <translation>Gateway IPv4 Kosong atau Tidak Valid</translation>
+        <translation>Gateway IPv4 kosong atau tidak valid</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/ipv4page.cpp" line="280"/>
+        <location filename="../frontend/netdetails/ipv4page.cpp" line="280" />
         <source>Invalid address</source>
-        <translation>Alamat IP Tidak Valid</translation>
+        <translation>Alamat IP tidak valid</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/ipv4page.cpp" line="289"/>
+        <location filename="../frontend/netdetails/ipv4page.cpp" line="289" />
         <source>Invalid subnet mask</source>
         <translation>Subnet mask tidak valid</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/ipv4page.cpp" line="316"/>
-        <location filename="../frontend/netdetails/ipv4page.cpp" line="317"/>
+        <location filename="../frontend/netdetails/ipv4page.cpp" line="316" />
+        <location filename="../frontend/netdetails/ipv4page.cpp" line="317" />
         <source>Required</source>
         <translation>Wajib diisi</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/ipv4page.cpp" line="385"/>
+        <location filename="../frontend/netdetails/ipv4page.cpp" line="385" />
         <source>Address conflict</source>
         <translation>Konflik alamat</translation>
     </message>
@@ -740,71 +419,63 @@
 <context>
     <name>Ipv6Page</name>
     <message>
-        <location filename="../frontend/netdetails/ipv6page.cpp" line="135"/>
+        <location filename="../frontend/netdetails/ipv6page.cpp" line="135" />
         <source>IPv6Config</source>
         <translation>Konfigurasi IPv6</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/ipv6page.cpp" line="136"/>
+        <location filename="../frontend/netdetails/ipv6page.cpp" line="136" />
         <source>Address</source>
         <translation>Alamat</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/ipv6page.cpp" line="137"/>
+        <location filename="../frontend/netdetails/ipv6page.cpp" line="137" />
         <source>Subnet prefix Length</source>
         <translation>Panjang prefiks subnet</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/ipv6page.cpp" line="138"/>
+        <location filename="../frontend/netdetails/ipv6page.cpp" line="138" />
         <source>Default Gateway</source>
         <translation>Gateway bawaan</translation>
     </message>
     <message>
-        <source>Prefs DNS</source>
-        <translation type="vanished">首选 DNS</translation>
-    </message>
-    <message>
-        <source>Alternative DNS</source>
-        <translation type="vanished">备选 DNS</translation>
-    </message>
-    <message>
-        <location filename="../frontend/netdetails/ipv6page.cpp" line="182"/>
+        <location filename="../frontend/netdetails/ipv6page.cpp" line="182" />
         <source>Auto(DHCP)</source>
         <translation>Otomatis</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/ipv6page.cpp" line="183"/>
+        <location filename="../frontend/netdetails/ipv6page.cpp" line="183" />
         <source>Manual</source>
         <translation>Manual</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/ipv6page.cpp" line="234"/>
-        <location filename="../frontend/netdetails/ipv6page.cpp" line="235"/>
+        <location filename="../frontend/netdetails/ipv6page.cpp" line="234" />
+        <location filename="../frontend/netdetails/ipv6page.cpp" line="235" />
         <source>Required</source>
         <translation>Wajib diisi</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/ipv6page.cpp" line="252"/>
+        <location filename="../frontend/netdetails/ipv6page.cpp" line="252" />
         <source>Invalid address</source>
         <translation>Alamat IP tidak valid</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/ipv6page.cpp" line="261"/>
+        <location filename="../frontend/netdetails/ipv6page.cpp" line="261" />
         <source>Invalid gateway</source>
         <translation>Alamat gateway tidak valid</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/ipv6page.cpp" line="281"/>
+        <location filename="../frontend/netdetails/ipv6page.cpp" line="281" />
         <source>IPv6 address is empty or invalid</source>
         <translation>Alamat IPv6 kosong atau tidak valid</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/ipv6page.cpp" line="287"/>
+        <location filename="../frontend/netdetails/ipv6page.cpp" line="287" />
         <source>IPv6 prefix length is empty or invalid</source>
-        <translation>Panjang awalan subnet IPv6 kosong atau tidak valid</translation>
+        <translation>Panjang prefiks subnet IPv6 kosong atau tidak valid</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/ipv6page.cpp" line="306"/>
+        <location filename="../frontend/netdetails/ipv6page.cpp" line="306" />
         <source>Address conflict</source>
         <translation>Konflik alamat</translation>
     </message>
@@ -812,101 +483,222 @@
 <context>
     <name>JoinHiddenWiFiPage</name>
     <message>
-        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="219"/>
+        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="376" />
         <source>Please enter the network information</source>
-        <translation>Silakan masukkan informasi jaringan yang ingin Anda ikuti</translation>
+        <translation>Masukkan informasi jaringan yang ingin Anda akses</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="224"/>
+        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="381" />
         <source>Network name(SSID)</source>
-        <translation>Nama Jaringan (SSID)</translation>
+        <translation>Nama jaringan (SSID)</translation>
     </message>
     <message>
-        <source>Remember the Network</source>
-        <translation type="vanished">记住该网络</translation>
-    </message>
-    <message>
-        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="132"/>
+        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="284" />
         <source>Connect WIFI</source>
-        <translation>Hubungkan WIFI</translation>
+        <translation>Sambungkan Wi-Fi</translation>
     </message>
     <message>
-        <source>Please enter the network information to connect</source>
-        <translation type="vanished">请输入要连接的网络信息</translation>
-    </message>
-    <message>
-        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="133"/>
+        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="285" />
         <source>Please check network config</source>
-        <translation>Silakan periksa konfigurasi jaringan</translation>
+        <translation>Periksa konfigurasi jaringan</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="134"/>
+        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="286" />
         <source>Connect</source>
-        <translation>Koneksi</translation>
+        <translation>Sambungan</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="225"/>
+        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="382" />
         <source>Show Network List</source>
         <translation>Tampilkan daftar jaringan</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="226"/>
+        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="383" />
         <source>Cancel</source>
         <translation>Batal</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="227"/>
+        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="384" />
         <source>Join</source>
         <translation>Gabung</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="236"/>
+        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="393" />
         <source>Required</source>
         <translation>Wajib diisi</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="238"/>
+        <location filename="../frontend/netdetails/joinhiddenwifipage.cpp" line="395" />
         <source>Find and Join WLAN</source>
-        <translation>Cari dan gabung ke jaringan area lokal nirkabel</translation>
+        <translation>Cari dan gabung ke LAN nirkabel</translation>
     </message>
+</context>
+<context>
+    <name>KyConnectOperation</name>
+    <message>
+        <location filename="../backend/dbus-interface/kylinconnectoperation.cpp" line="134" />
+        <location filename="../backend/dbus-interface/kylinconnectoperation.cpp" line="309" />
+        <source>it can not find connection</source>
+        <translation type="unfinished" /></message>
+    <message>
+        <location filename="../backend/dbus-interface/kylinconnectoperation.cpp" line="164" />
+        <source>the connect type is</source>
+        <translation type="unfinished" /></message>
+    <message>
+        <location filename="../backend/dbus-interface/kylinconnectoperation.cpp" line="166" />
+        <source>, but it is not wired</source>
+        <translation type="unfinished" /></message>
+    <message>
+        <location filename="../backend/dbus-interface/kylinconnectoperation.cpp" line="193" />
+        <source>device Identifier is empty, its name</source>
+        <translation type="unfinished" /></message>
+    <message>
+        <location filename="../backend/dbus-interface/kylinconnectoperation.cpp" line="230" />
+        <source>activate connection failed: </source>
+        <translation type="unfinished" /></message>
+    <message>
+        <location filename="../backend/dbus-interface/kylinconnectoperation.cpp" line="267" />
+        <source>it can not find the activate connect</source>
+        <translation type="unfinished" /></message>
+    <message>
+        <location filename="../backend/dbus-interface/kylinconnectoperation.cpp" line="268" />
+        <source>uuid</source>
+        <translation type="unfinished" /></message>
+    <message>
+        <location filename="../backend/dbus-interface/kylinconnectoperation.cpp" line="284" />
+        <source>deactivation of connection</source>
+        <translation type="unfinished" /></message>
+    <message>
+        <location filename="../backend/dbus-interface/kylinconnectoperation.cpp" line="285" />
+        <source>failed:</source>
+        <translation type="unfinished" /></message>
+</context>
+<context>
+    <name>KyVpnConnectOperation</name>
+    <message>
+        <location filename="../backend/dbus-interface/kyvpnconnectoperation.cpp" line="38" />
+        <source>create vpn connection failed: </source>
+        <translation type="unfinished" /></message>
+    <message>
+        <location filename="../backend/dbus-interface/kyvpnconnectoperation.cpp" line="1497" />
+        <source>the connect type is</source>
+        <translation type="unfinished" /></message>
+    <message>
+        <location filename="../backend/dbus-interface/kyvpnconnectoperation.cpp" line="1499" />
+        <source>, but it is not vpn</source>
+        <translation type="unfinished" /></message>
+    <message>
+        <location filename="../backend/dbus-interface/kyvpnconnectoperation.cpp" line="1513" />
+        <source>activate vpn connection failed: </source>
+        <translation type="unfinished" /></message>
+</context>
+<context>
+    <name>KyWiredConnectOperation</name>
+    <message>
+        <location filename="../backend/dbus-interface/kylinwiredconnectoperation.cpp" line="69" />
+        <source>create wired connection failed: </source>
+        <translation type="unfinished" /></message>
+    <message>
+        <location filename="../backend/dbus-interface/kylinwiredconnectoperation.cpp" line="87" />
+        <location filename="../backend/dbus-interface/kylinwiredconnectoperation.cpp" line="287" />
+        <source>it can not find connection</source>
+        <translation type="unfinished" /></message>
+</context>
+<context>
+    <name>KyWirelessConnectOperation</name>
+    <message>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="186" />
+        <source>create wireless connection failed: </source>
+        <translation type="unfinished" /></message>
+    <message>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="220" />
+        <source>create wireless tls connection failed: </source>
+        <translation type="unfinished" /></message>
+    <message>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="254" />
+        <source>create wireless peap connection failed: </source>
+        <translation type="unfinished" /></message>
+    <message>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="288" />
+        <source>create wireless ttls connection failed: </source>
+        <translation type="unfinished" /></message>
+    <message>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="323" />
+        <source>create wireless leap connection failed: </source>
+        <translation type="unfinished" /></message>
+    <message>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="358" />
+        <source>create wireless pwd connection failed: </source>
+        <translation type="unfinished" /></message>
+    <message>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="393" />
+        <source>create wireless fast connection failed: </source>
+        <translation type="unfinished" /></message>
+    <message>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="409" />
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="435" />
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="455" />
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="482" />
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="514" />
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="531" />
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="558" />
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="576" />
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="594" />
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="612" />
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="630" />
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="648" />
+        <source>it can not find connection</source>
+        <translation type="unfinished" /></message>
+    <message>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="1385" />
+        <source>Create hotspot faild.UUID is empty, its name</source>
+        <translation type="unfinished" /></message>
+    <message>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="1399" />
+        <source>Create hotspot faild.Device Identifier is empty, its name</source>
+        <translation type="unfinished" /></message>
+    <message>
+        <location filename="../backend/dbus-interface/kywirelessconnectoperation.cpp" line="1409" />
+        <source>Create hotspot faild. </source>
+        <translation type="unfinished" /></message>
 </context>
 <context>
     <name>LanListItem</name>
     <message>
-        <location filename="../frontend/list-items/lanlistitem.cpp" line="78"/>
+        <location filename="../frontend/list-items/lanlistitem.cpp" line="78" />
         <source>Not connected</source>
-        <translation>Tidak terhubung</translation>
+        <translation>Tidak tersambung</translation>
     </message>
     <message>
-        <location filename="../frontend/list-items/lanlistitem.cpp" line="133"/>
+        <location filename="../frontend/list-items/lanlistitem.cpp" line="133" />
         <source>Wired Device not carried</source>
-        <translation>Kabel jaringan tidak dimasukkan</translation>
+        <translation>Kabel jaringan tidak terpasang</translation>
     </message>
     <message>
-        <location filename="../frontend/list-items/lanlistitem.cpp" line="152"/>
-        <location filename="../frontend/list-items/lanlistitem.cpp" line="171"/>
-        <location filename="../frontend/list-items/lanlistitem.cpp" line="188"/>
-        <location filename="../frontend/list-items/lanlistitem.cpp" line="299"/>
+        <location filename="../frontend/list-items/lanlistitem.cpp" line="152" />
+        <location filename="../frontend/list-items/lanlistitem.cpp" line="171" />
+        <location filename="../frontend/list-items/lanlistitem.cpp" line="188" />
+        <location filename="../frontend/list-items/lanlistitem.cpp" line="299" />
         <source>Disconnect</source>
         <translation>Putuskan</translation>
     </message>
     <message>
-        <location filename="../frontend/list-items/lanlistitem.cpp" line="148"/>
-        <location filename="../frontend/list-items/lanlistitem.cpp" line="173"/>
-        <location filename="../frontend/list-items/lanlistitem.cpp" line="186"/>
-        <location filename="../frontend/list-items/lanlistitem.cpp" line="303"/>
+        <location filename="../frontend/list-items/lanlistitem.cpp" line="148" />
+        <location filename="../frontend/list-items/lanlistitem.cpp" line="173" />
+        <location filename="../frontend/list-items/lanlistitem.cpp" line="186" />
+        <location filename="../frontend/list-items/lanlistitem.cpp" line="303" />
         <source>Connect</source>
-        <translation>Koneksi</translation>
+        <translation>Sambungan</translation>
     </message>
     <message>
-        <location filename="../frontend/list-items/lanlistitem.cpp" line="177"/>
-        <location filename="../frontend/list-items/lanlistitem.cpp" line="193"/>
+        <location filename="../frontend/list-items/lanlistitem.cpp" line="177" />
+        <location filename="../frontend/list-items/lanlistitem.cpp" line="193" />
         <source>Property</source>
         <translation>Properti</translation>
     </message>
     <message>
-        <location filename="../frontend/list-items/lanlistitem.cpp" line="178"/>
-        <location filename="../frontend/list-items/lanlistitem.cpp" line="195"/>
+        <location filename="../frontend/list-items/lanlistitem.cpp" line="178" />
+        <location filename="../frontend/list-items/lanlistitem.cpp" line="195" />
         <source>Delete</source>
         <translation>Hapus jaringan ini</translation>
     </message>
@@ -914,80 +706,68 @@
 <context>
     <name>LanPage</name>
     <message>
-        <location filename="../frontend/tab-pages/lanpage.cpp" line="1311"/>
+        <location filename="../frontend/tab-pages/lanpage.cpp" line="1311" />
         <source>No ethernet device avaliable</source>
-        <translation>Perangkat kabel tidak terdeteksi</translation>
+        <translation>Perangkat berkabel tidak terdeteksi</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/lanpage.cpp" line="812"/>
+        <location filename="../frontend/tab-pages/lanpage.cpp" line="812" />
         <source>LAN</source>
-        <translation>Jaringan kabel</translation>
+        <translation>Jaringan berkabel</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/lanpage.cpp" line="101"/>
+        <location filename="../frontend/tab-pages/lanpage.cpp" line="101" />
         <source>conflict, unable to connect to the network normally!</source>
-        <translation>Konflik, tidak dapat terhubung ke jaringan secara normal!</translation>
+        <translation>Konflik, tidak dapat tersambung ke jaringan secara normal!</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/lanpage.cpp" line="442"/>
+        <location filename="../frontend/tab-pages/lanpage.cpp" line="442" />
         <source>No wired network card detected</source>
-        <translation>Kartu jaringan kabel tidak terdeteksi</translation>
+        <translation>Kartu jaringan berkabel tidak terdeteksi</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/lanpage.cpp" line="814"/>
+        <location filename="../frontend/tab-pages/lanpage.cpp" line="814" />
         <source>Activated LAN</source>
-        <translation>Jaringanku</translation>
+        <translation>Jaringan saya</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/lanpage.cpp" line="824"/>
+        <location filename="../frontend/tab-pages/lanpage.cpp" line="824" />
         <source>Inactivated LAN</source>
-        <translation>Jaringan lainnya</translation>
+        <translation>Jaringan lain</translation>
     </message>
     <message>
-        <source>Connected, no internet access</source>
-        <translation type="vanished">已连接，无互联网</translation>
-    </message>
-    <message>
-        <location filename="../frontend/tab-pages/lanpage.cpp" line="1590"/>
+        <location filename="../frontend/tab-pages/lanpage.cpp" line="1594" />
         <source>Connected, restricting access</source>
-        <translation>Terhubung, Jaringan Terbatas</translation>
+        <translation>Tersambung, jaringan terbatas</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/lanpage.cpp" line="1600"/>
+        <location filename="../frontend/tab-pages/lanpage.cpp" line="1604" />
         <source>No internet access. Please click Network Check to specific reasons.</source>
-        <translation>Tidak dapat mengakses internet. Klik deteksi jaringan untuk melihat penyebab spesifiknya.</translation>
+        <translation>Tidak dapat mengakses internet. Silakan klik pemeriksaan jaringan untuk melihat penyebab pastinya.</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/lanpage.cpp" line="1610"/>
+        <location filename="../frontend/tab-pages/lanpage.cpp" line="1614" />
         <source>Network Check</source>
-        <translation>Deteksi jaringan</translation>
+        <translation>Pemeriksaan jaringan</translation>
     </message>
     <message>
-        <source>LAN Disconnected Successfully</source>
-        <translation type="vanished">有线网络已断开</translation>
-    </message>
-    <message>
-        <location filename="../frontend/tab-pages/lanpage.cpp" line="1411"/>
+        <location filename="../frontend/tab-pages/lanpage.cpp" line="1415" />
         <source>Wired Device not carried</source>
         <translation>Kabel jaringan tidak terpasang</translation>
     </message>
     <message>
-        <source>LAN Connected Successfully</source>
-        <translation type="vanished">有线网络已连接</translation>
-    </message>
-    <message>
-        <location filename="../frontend/tab-pages/lanpage.cpp" line="1532"/>
-        <location filename="../frontend/tab-pages/lanpage.cpp" line="1535"/>
+        <location filename="../frontend/tab-pages/lanpage.cpp" line="1536" />
+        <location filename="../frontend/tab-pages/lanpage.cpp" line="1539" />
         <source>Connected: </source>
-        <translation>Terhubung: </translation>
+        <translation>Tersambung: </translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/lanpage.cpp" line="1522"/>
+        <location filename="../frontend/tab-pages/lanpage.cpp" line="1526" />
         <source>Not Connected</source>
-        <translation>Tidak terhubung</translation>
+        <translation>Tidak tersambung</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/lanpage.cpp" line="1532"/>
+        <location filename="../frontend/tab-pages/lanpage.cpp" line="1536" />
         <source>(Limited)</source>
         <translation>(Jaringan terbatas)</translation>
     </message>
@@ -995,100 +775,88 @@
 <context>
     <name>ListItem</name>
     <message>
-        <location filename="../frontend/list-items/listitem.cpp" line="183"/>
+        <location filename="../frontend/list-items/listitem.cpp" line="183" />
         <source>Kylin NM</source>
         <translation>Alat pengaturan jaringan</translation>
     </message>
     <message>
-        <location filename="../frontend/list-items/listitem.cpp" line="186"/>
+        <location filename="../frontend/list-items/listitem.cpp" line="186" />
         <source>kylin network applet desktop message</source>
-        <translation>Pesan notifikasi jaringan</translation>
+        <translation>Pesan petunjuk jaringan</translation>
     </message>
 </context>
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../frontend/mainwindow.cpp" line="271"/>
-        <location filename="../frontend/mainwindow.cpp" line="302"/>
+        <location filename="../frontend/mainwindow.cpp" line="265" />
+        <location filename="../frontend/mainwindow.cpp" line="296" />
         <source>kylin-nm</source>
         <translation>Alat jaringan</translation>
     </message>
     <message>
-        <location filename="../frontend/mainwindow.cpp" line="465"/>
+        <location filename="../frontend/mainwindow.cpp" line="460" />
         <source>LAN</source>
         <translatorcomment>有线网络</translatorcomment>
-        <translation>Jaringan kabel</translation>
+        <translation>Jaringan berkabel</translation>
     </message>
     <message>
-        <location filename="../frontend/mainwindow.cpp" line="467"/>
+        <location filename="../frontend/mainwindow.cpp" line="462" />
         <source>WLAN</source>
         <translatorcomment>无线局域网</translatorcomment>
-        <translation>Jaringan Area Lokal Nirkabel</translation>
+        <translation>LAN nirkabel</translation>
     </message>
     <message>
-        <source>Show MainWindow</source>
-        <translation type="vanished">打开网络工具</translation>
-    </message>
-    <message>
-        <location filename="../frontend/mainwindow.cpp" line="500"/>
+        <location filename="../frontend/mainwindow.cpp" line="495" />
         <source>Settings</source>
         <translatorcomment>设置网络项</translatorcomment>
-        <translation>Atur Item Jaringan</translation>
+        <translation>Atur item jaringan</translation>
     </message>
     <message>
-        <location filename="../frontend/mainwindow.cpp" line="501"/>
+        <location filename="../frontend/mainwindow.cpp" line="496" />
         <source>Network Connectivity Detection</source>
-        <translation>Deteksi konektivitas jaringan</translation>
+        <translation>Pemeriksaan konektivitas jaringan</translation>
     </message>
     <message>
-        <location filename="../frontend/mainwindow.cpp" line="842"/>
-        <location filename="../frontend/mainwindow.cpp" line="1204"/>
+        <location filename="../frontend/mainwindow.cpp" line="847" />
+        <location filename="../frontend/mainwindow.cpp" line="1252" />
         <source>Network tool</source>
         <translation>Alat jaringan</translation>
     </message>
     <message>
-        <location filename="../frontend/mainwindow.cpp" line="856"/>
+        <location filename="../frontend/mainwindow.cpp" line="861" />
         <source>Network Card</source>
-        <translation>Kartu Jaringan</translation>
+        <translation>Kartu jaringan</translation>
     </message>
     <message>
-        <location filename="../frontend/mainwindow.cpp" line="950"/>
+        <location filename="../frontend/mainwindow.cpp" line="959" />
         <source>Connected</source>
         <translation>Tersambung</translation>
     </message>
     <message>
-        <location filename="../frontend/mainwindow.cpp" line="950"/>
+        <location filename="../frontend/mainwindow.cpp" line="959" />
         <source>Not Connected</source>
-        <translation>Tidak terhubung</translation>
+        <translation>Tidak tersambung</translation>
     </message>
     <message>
-        <location filename="../frontend/mainwindow.cpp" line="1187"/>
+        <location filename="../frontend/mainwindow.cpp" line="1235" />
         <source>Not connected to the network</source>
-        <translation>Jaringan Tidak Terhubung</translation>
-    </message>
-    <message>
-        <source>Connection Failed</source>
-        <translation type="vanished">连接失败</translation>
-    </message>
-    <message>
-        <source>&lt;b&gt;Failed to connect enterprise wifi &quot;%1&quot;&lt;/b&gt;&lt;br/&gt;Failed to connect, please check network config.</source>
-        <translation type="vanished">&lt;b&gt;企业WIFI &quot;%1&quot;连接失败&lt;/b&gt;&lt;br/&gt;连接失败，请检查网络配置。</translation>
+        <translation>Tidak tersambung ke jaringan</translation>
     </message>
 </context>
 <context>
     <name>MultipleDnsWidget</name>
     <message>
-        <location filename="../frontend/netdetails/multiplednswidget.cpp" line="61"/>
+        <location filename="../frontend/netdetails/multiplednswidget.cpp" line="61" />
         <source>DNS server(Drag to sort)</source>
         <translation>Konfigurasi lanjutan server DNS</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/multiplednswidget.cpp" line="68"/>
-        <source>Click &quot;+&quot; to configure DNS</source>
-        <translation>Klik &quot;+&quot; untuk mengonfigurasi DNS</translation>
+        <location filename="../frontend/netdetails/multiplednswidget.cpp" line="68" />
+        <source>Click "+" to configure DNS</source>
+        <translation>Klik "+" untuk mengonfigurasi DNS</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/multiplednswidget.cpp" line="106"/>
+        <location filename="../frontend/netdetails/multiplednswidget.cpp" line="106" />
         <source>Settings</source>
         <translation>Pengaturan lanjutan</translation>
     </message>
@@ -1096,637 +864,471 @@
 <context>
     <name>NetDetail</name>
     <message>
-        <location filename="../frontend/netdetails/netdetail.cpp" line="134"/>
+        <location filename="../frontend/netdetails/netdetail.cpp" line="134" />
         <source>Kylin NM</source>
         <translation>Alat pengaturan jaringan</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/netdetail.cpp" line="137"/>
+        <location filename="../frontend/netdetails/netdetail.cpp" line="137" />
         <source>kylin network desktop message</source>
-        <translation>Pesan peringatan jaringan</translation>
+        <translation>Pesan petunjuk jaringan</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/netdetail.cpp" line="413"/>
+        <location filename="../frontend/netdetails/netdetail.cpp" line="413" />
         <source>Detail</source>
         <translation>Detail</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/netdetail.cpp" line="414"/>
+        <location filename="../frontend/netdetails/netdetail.cpp" line="414" />
         <source>IPv4</source>
         <translation>IPv4</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/netdetail.cpp" line="417"/>
+        <location filename="../frontend/netdetails/netdetail.cpp" line="417" />
         <source>IPv6</source>
         <translation>IPv6</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/netdetail.cpp" line="420"/>
+        <location filename="../frontend/netdetails/netdetail.cpp" line="420" />
         <source>Security</source>
-        <translation>Keamanan</translation>
+        <translation>Aman</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/netdetail.cpp" line="971"/>
+        <location filename="../frontend/netdetails/netdetail.cpp" line="971" />
         <source>start check IPv4 address conflict</source>
-        <translation>Mulai mendeteksi konflik alamat IPv4</translation>
+        <translation>Mulai memeriksa konflik alamat IPv4</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/netdetail.cpp" line="988"/>
+        <location filename="../frontend/netdetails/netdetail.cpp" line="988" />
         <source>start check IPv6 address conflict</source>
-        <translation>Mulai mendeteksi konflik alamat IPv6</translation>
+        <translation>Mulai memeriksa konflik alamat IPv6</translation>
     </message>
     <message>
-        <source>Close</source>
-        <translation type="vanished">关闭</translation>
-    </message>
-    <message>
-        <location filename="../frontend/netdetails/netdetail.cpp" line="429"/>
+        <location filename="../frontend/netdetails/netdetail.cpp" line="429" />
         <source>Config</source>
         <translation>Konfigurasi</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/netdetail.cpp" line="438"/>
+        <location filename="../frontend/netdetails/netdetail.cpp" line="438" />
         <source>Confirm</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/netdetail.cpp" line="440"/>
+        <location filename="../frontend/netdetails/netdetail.cpp" line="440" />
         <source>Cancel</source>
         <translation>Batal</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/netdetail.cpp" line="505"/>
+        <location filename="../frontend/netdetails/netdetail.cpp" line="505" />
         <source>Forget this network</source>
         <translation>Lupakan jaringan ini</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/netdetail.cpp" line="507"/>
+        <location filename="../frontend/netdetails/netdetail.cpp" line="507" />
         <source>Delete this network</source>
         <translation>Hapus jaringan ini</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/netdetail.cpp" line="486"/>
+        <location filename="../frontend/netdetails/netdetail.cpp" line="486" />
         <source>Add LAN Connect</source>
-        <translation>Tambah jaringan kabel</translation>
+        <translation>Tambah jaringan berkabel</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/netdetail.cpp" line="491"/>
+        <location filename="../frontend/netdetails/netdetail.cpp" line="491" />
         <source>Connect Hidden WLAN</source>
-        <translation>Hubungkan ke WLAN Tersembunyi</translation>
+        <translation>Sambungkan ke WLAN tersembunyi</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/netdetail.cpp" line="683"/>
-        <location filename="../frontend/netdetails/netdetail.cpp" line="695"/>
-        <location filename="../frontend/netdetails/netdetail.cpp" line="1237"/>
+        <location filename="../frontend/netdetails/netdetail.cpp" line="683" />
+        <location filename="../frontend/netdetails/netdetail.cpp" line="695" />
+        <location filename="../frontend/netdetails/netdetail.cpp" line="1237" />
         <source>None</source>
         <translation>Tidak ada</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/netdetail.cpp" line="815"/>
-        <location filename="../frontend/netdetails/netdetail.cpp" line="816"/>
-        <location filename="../frontend/netdetails/netdetail.cpp" line="817"/>
+        <location filename="../frontend/netdetails/netdetail.cpp" line="815" />
+        <location filename="../frontend/netdetails/netdetail.cpp" line="816" />
+        <location filename="../frontend/netdetails/netdetail.cpp" line="817" />
         <source>Auto</source>
         <translation>Otomatis</translation>
     </message>
     <message>
-        <source>start check ipv4 address conflict</source>
-        <translation type="vanished">开始检测 ipv4 地址冲突</translation>
-    </message>
-    <message>
-        <source>start check ipv6 address conflict</source>
-        <translation type="vanished">开始检测 ipv6 地址冲突</translation>
-    </message>
-    <message>
-        <source>ipv4 address conflict!</source>
-        <translation type="vanished">ipv4地址冲突！</translation>
-    </message>
-    <message>
-        <source>ipv6 address conflict!</source>
-        <translation type="vanished">ipv6地址冲突！</translation>
-    </message>
-    <message>
-        <location filename="../frontend/netdetails/netdetail.cpp" line="1233"/>
+        <location filename="../frontend/netdetails/netdetail.cpp" line="1233" />
         <source>this wifi no support enterprise type</source>
         <translation>Wi-Fi ini tidak mendukung jenis jaringan perusahaan</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/netdetail.cpp" line="1238"/>
+        <location filename="../frontend/netdetails/netdetail.cpp" line="1238" />
         <source>this wifi no support None type</source>
-        <translation>Wifi ini tidak mendukung tipe kosong</translation>
+        <translation>Wi-Fi ini tidak mendukung jenis kosong</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/netdetail.cpp" line="1243"/>
+        <location filename="../frontend/netdetails/netdetail.cpp" line="1243" />
         <source>this wifi no support WPA2 type</source>
-        <translation>Wifi ini tidak mendukung jenis WPA2</translation>
+        <translation>Wi-Fi ini tidak mendukung jenis WPA2</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/netdetail.cpp" line="1246"/>
+        <location filename="../frontend/netdetails/netdetail.cpp" line="1246" />
         <source>this wifi no support WPA3 type</source>
-        <translation>Wifi ini tidak mendukung tipe WPA3</translation>
-    </message>
-    <message>
-        <source>SSID:</source>
-        <translation type="obsolete">SSID：</translation>
-    </message>
-    <message>
-        <source>Protocol:</source>
-        <translation type="obsolete">协议：</translation>
-    </message>
-    <message>
-        <source>Hz:</source>
-        <translation type="obsolete">网络频带：</translation>
-    </message>
-    <message>
-        <source>Chan:</source>
-        <translation type="obsolete">网络通道：</translation>
-    </message>
-    <message>
-        <source>BandWidth:</source>
-        <translation type="obsolete">带宽：</translation>
-    </message>
-    <message>
-        <source>IPv4:</source>
-        <translation type="obsolete">IPv4地址：</translation>
-    </message>
-    <message>
-        <source>IPv4 DNS:</source>
-        <translation type="obsolete">IPv4 DNS服务器：</translation>
-    </message>
-    <message>
-        <source>IPv6:</source>
-        <translation type="obsolete">本地链接IPv6地址：</translation>
-    </message>
-    <message>
-        <source>Mac:</source>
-        <translation type="obsolete">物理地址：</translation>
-    </message>
-</context>
-<context>
-    <name>OldMainWindow</name>
-    <message>
-        <source>kylin-nm</source>
-        <translation type="obsolete">网络工具</translation>
-    </message>
-    <message>
-        <source>Show MainWindow</source>
-        <translation type="obsolete">打开网络工具</translation>
-    </message>
-    <message>
-        <source>Not connected</source>
-        <translation type="obsolete">未连接</translation>
+        <translation>Wi-Fi ini tidak mendukung jenis WPA3</translation>
     </message>
 </context>
 <context>
     <name>OneConnForm</name>
     <message>
-        <location filename="../frontend/list-items/oneconnform.ui" line="14"/>
+        <location filename="../frontend/list-items/oneconnform.ui" line="14" />
         <source>Form</source>
         <translation>Form</translation>
-    </message>
-    <message>
-        <source>Connect</source>
-        <translation type="obsolete">连接</translation>
-    </message>
-    <message>
-        <source>Disconnect</source>
-        <translation type="obsolete">断开</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>Forget</source>
-        <translation type="obsolete">忘记此网络</translation>
-    </message>
-    <message>
-        <source>None</source>
-        <translation type="obsolete">无</translation>
     </message>
 </context>
 <context>
     <name>OneLancForm</name>
     <message>
-        <location filename="../frontend/list-items/onelancform.ui" line="14"/>
+        <location filename="../frontend/list-items/onelancform.ui" line="14" />
         <source>Form</source>
         <translation>Form</translation>
-    </message>
-    <message>
-        <source>Connect</source>
-        <translation type="obsolete">连接</translation>
-    </message>
-    <message>
-        <source>Disconnect</source>
-        <translation type="obsolete">断开</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>Not connected</source>
-        <translation type="obsolete">未连接</translation>
     </message>
 </context>
 <context>
     <name>SecurityPage</name>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="110"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="110" />
         <source>Remember the Network</source>
         <translation>Ingat jaringan ini</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="218"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="218" />
         <source>Security</source>
         <translation>Keamanan</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="219"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="239"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="219" />
+        <location filename="../frontend/netdetails/securitypage.cpp" line="239" />
         <source>Password</source>
         <translation>Kunci</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="223"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="223" />
         <source>EAP type</source>
         <translation>Metode EAP</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="225"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="225" />
         <source>Identity</source>
         <translation>Identitas anonim</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="226"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="226" />
         <source>Domain</source>
         <translation>Domain</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="227"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="227" />
         <source>CA certficate</source>
         <translation>Sertifikat CA</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="228"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="228" />
         <source>no need for CA certificate</source>
         <translation>Tidak memerlukan sertifikat CA</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="229"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="229" />
         <source>User certificate</source>
         <translation>Sertifikat pengguna</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="230"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="230" />
         <source>User private key</source>
-        <translation>Kunci pribadi pengguna</translation>
+        <translation>Kunci privat pengguna</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="231"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="231" />
         <source>User key password</source>
         <translation>Kata sandi kunci pengguna</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="232"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="232" />
         <source>Password options</source>
         <translation>Opsi kata sandi</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="233"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="241"/>
-        <location filename="../frontend/netdetails/securitypage.h" line="128"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="233" />
+        <location filename="../frontend/netdetails/securitypage.cpp" line="241" />
+        <location filename="../frontend/netdetails/securitypage.h" line="129" />
         <source>Required</source>
         <translation>Wajib diisi</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="237"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="237" />
         <source>Ineer authentication</source>
-        <translation>Autentikasi Internal</translation>
+        <translation>Autentikasi internal</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="238"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="238" />
         <source>Username</source>
         <translation>Nama pengguna</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="240"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="240" />
         <source>Ask pwd each query</source>
-        <translation>Tanyakan Kata Sandi Setiap Kali</translation>
+        <translation>Tanya kata sandi setiap kali</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="244"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="257"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="260"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="263"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="283"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="361"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="504"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1043"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1127"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1161"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1183"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1206"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1261"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="244" />
+        <location filename="../frontend/netdetails/securitypage.cpp" line="257" />
+        <location filename="../frontend/netdetails/securitypage.cpp" line="260" />
+        <location filename="../frontend/netdetails/securitypage.cpp" line="263" />
+        <location filename="../frontend/netdetails/securitypage.cpp" line="283" />
+        <location filename="../frontend/netdetails/securitypage.cpp" line="362" />
+        <location filename="../frontend/netdetails/securitypage.cpp" line="510" />
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1098" />
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1182" />
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1216" />
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1238" />
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1261" />
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1316" />
         <source>None</source>
         <translation>Tidak ada</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="245"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="245" />
         <source>WPA&amp;WPA2 Personal</source>
-        <translation>WPA&amp;WPA2 Personal</translation>
+        <translation>WPA&amp;WPA2 Pribadi</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="246"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="246" />
         <source>WPA&amp;WPA2 Enterprise</source>
-        <translation>WPA&amp;WPA2 Enterprise</translation>
+        <translation>WPA&amp;WPA2 Perusahaan</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="247"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="247" />
         <source>WPA3 Personal</source>
-        <translation>WPA3 Personal</translation>
+        <translation>WPA3 Pribadi</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="258"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="261"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="264"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="284"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="258" />
+        <location filename="../frontend/netdetails/securitypage.cpp" line="261" />
+        <location filename="../frontend/netdetails/securitypage.cpp" line="264" />
+        <location filename="../frontend/netdetails/securitypage.cpp" line="284" />
         <source>Choose from file...</source>
         <translation>Pilih dari berkas...</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="267"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="267" />
         <source>Store passwords only for this user</source>
-        <translation>Simpan kata sandi hanya untuk pengguna ini</translation>
+        <translation>Hanya simpan kata sandi untuk pengguna ini</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="267"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="267" />
         <source>Store password only for this user</source>
-        <translation>Simpan kata sandi hanya untuk pengguna ini</translation>
+        <translation>Hanya simpan kata sandi untuk pengguna ini</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="269"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="269" />
         <source>Store passwords for all users</source>
         <translation>Simpan kata sandi untuk semua pengguna</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="269"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="269" />
         <source>Store password for all users</source>
         <translation>Simpan kata sandi untuk semua pengguna</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="271"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="271" />
         <source>Ask this password every time</source>
-        <translation>Selalu tanyakan kata sandi ini</translation>
+        <translation>Tanya kata sandi ini setiap kali</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="271"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="271" />
         <source>Ask password every time</source>
-        <translation>Selalu tanyakan kata sandi ini</translation>
+        <translation>Tanya kata sandi ini setiap kali</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="998"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1053" />
         <source>Wifi password length less than 8</source>
-        <translation>Panjang kunci wifi kurang dari delapan karakter</translation>
+        <translation>Panjang kunci Wi-Fi kurang dari 8 karakter</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1006"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1061" />
         <source>TLS identity is empty</source>
         <translation>Identitas anonim TLS kosong</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1012"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1067" />
         <source>CA cert filepath is invalid</source>
-        <translation>Jalur berkas sertifikat CA ilegal</translation>
+        <translation>Jalur berkas sertifikat CA tidak valid</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1019"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1074" />
         <source>Client cert filepath is invalid</source>
         <translation>Jalur berkas sertifikat pengguna tidak valid</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1026"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1081" />
         <source>Client private key filepath is invalid</source>
-        <translation>Jalur berkas kunci pribadi pengguna tidak valid</translation>
+        <translation>Jalur berkas kunci privat pengguna tidak valid</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1032"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1087" />
         <source>Client private key password is empty</source>
         <translation>Kata sandi kunci pengguna kosong</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1038"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1051"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1093" />
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1106" />
         <source>User name or user password is empty</source>
         <translation>Nama pengguna atau kunci kosong</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1045"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1100" />
         <source>No PAC file is selected </source>
-        <translation>File PAC tidak dipilih </translation>
+        <translation>Berkas PAC tidak dipilih</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1149"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1174"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1196"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1204" />
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1229" />
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1251" />
         <source>Choose a CA certificate</source>
-        <translation>Pilih Sertifikat CA</translation>
+        <translation>Pilih sebuah sertifikat CA</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1252"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1307" />
         <source>PAC Files ( *.pac)</source>
         <translation>PAC Files ( *.pac)</translation>
     </message>
     <message>
-        <source>CA Files (*.pem *.der *.p12 *.crt *.cer *.pfx)</source>
-        <translation type="vanished">CA 证书 (*.pem *.der *.p12 *.crt *.cer *.pfx)</translation>
-    </message>
-    <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="276"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="276" />
         <source>PAC provisioning</source>
         <translation>Konfigurasi PAC</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="277"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="277" />
         <source>Allow automatic PAC provisioning</source>
         <translation>Izinkan konfigurasi PAC otomatis</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="278"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="278" />
         <source>PAC file</source>
         <translation>Berkas PAC</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="279"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="279" />
         <source>Anonymous</source>
         <translation>Anonim</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="280"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="280" />
         <source>Authenticated</source>
-        <translation>Telah Diautentikasi</translation>
+        <translation>Terautentikasi</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="281"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="281" />
         <source>Both</source>
         <translation>Gunakan keduanya</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1150"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1175"/>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1197"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1205" />
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1230" />
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1252" />
         <source>CA Files ( *.pem *.der *.p12 *.crt *.cer *.pfx)</source>
-        <translation>File CA ( *.pem *.der *.p12 *.crt *.cer *.pfx)</translation>
+        <translation>CA Files ( *.pem *.der *.p12 *.crt *.cer *.pfx)</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/securitypage.cpp" line="1251"/>
+        <location filename="../frontend/netdetails/securitypage.cpp" line="1306" />
         <source>Choose a PAC file</source>
-        <translation>Pilih berkas PAC</translation>
+        <translation>Pilih sebuah berkas PAC</translation>
     </message>
     <message>
-        <source>PAC Files (*.pac)</source>
-        <translation type="vanished">PAC 文件(*.pac)</translation>
-    </message>
-    <message>
-        <location filename="../frontend/netdetails/securitypage.h" line="129"/>
+        <location filename="../frontend/netdetails/securitypage.h" line="130" />
         <source> </source>
-        <translation> </translation>
-    </message>
+        <translation type="unfinished" /></message>
 </context>
 <context>
     <name>TabPage</name>
     <message>
-        <location filename="../frontend/tab-pages/tabpage.cpp" line="107"/>
+        <location filename="../frontend/tab-pages/tabpage.cpp" line="107" />
         <source>Current Device</source>
         <translation>Kartu jaringan saat ini</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/tabpage.cpp" line="114"/>
+        <location filename="../frontend/tab-pages/tabpage.cpp" line="114" />
         <source>Devices Closed!</source>
-        <translation>Perangkat dimatikan!</translation>
+        <translation>Perangkat ditutup!</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/tabpage.cpp" line="171"/>
+        <location filename="../frontend/tab-pages/tabpage.cpp" line="171" />
         <source>Settings</source>
         <translation>Pengaturan jaringan</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/tabpage.cpp" line="429"/>
+        <location filename="../frontend/tab-pages/tabpage.cpp" line="429" />
         <source>Kylin NM</source>
         <translation>Alat pengaturan jaringan</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/tabpage.cpp" line="432"/>
+        <location filename="../frontend/tab-pages/tabpage.cpp" line="432" />
         <source>kylin network applet desktop message</source>
-        <translation>Pesan notifikasi jaringan</translation>
+        <translation>Pesan petunjuk jaringan</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/tabpage.cpp" line="626"/>
+        <location filename="../frontend/tab-pages/tabpage.cpp" line="626" />
         <source>connected</source>
-        <translation>Telah Terhubung</translation>
-    </message>
-</context>
-<context>
-    <name>VpnPage</name>
-    <message>
-        <source>Wired Device not carried</source>
-        <translation type="obsolete">未插入网线</translation>
+        <translation>Tersambung</translation>
     </message>
 </context>
 <context>
     <name>WarningDialog</name>
     <message>
-        <location filename="../frontend/netdetails/netdetail.cpp" line="81"/>
+        <location filename="../frontend/netdetails/netdetail.cpp" line="81" />
         <source>Unable to save modifications</source>
         <translation>Tidak dapat menyimpan perubahan</translation>
     </message>
     <message>
-        <location filename="../frontend/netdetails/netdetail.cpp" line="84"/>
+        <location filename="../frontend/netdetails/netdetail.cpp" line="84" />
         <source>Confirm</source>
         <translation>OK</translation>
     </message>
 </context>
 <context>
-    <name>WiFiConfigDialog</name>
-    <message>
-        <location filename="../frontend/wificonfigdialog.ui" line="14"/>
-        <source>Dialog</source>
-        <translation>Dialog</translation>
-    </message>
-    <message>
-        <location filename="../frontend/wificonfigdialog.cpp" line="41"/>
-        <source>WLAN Authentication</source>
-        <translation>Autentikasi WLAN</translation>
-    </message>
-    <message>
-        <location filename="../frontend/wificonfigdialog.cpp" line="52"/>
-        <source>Input WLAN Information Please</source>
-        <translation>Silakan masukkan informasi WLAN</translation>
-    </message>
-    <message>
-        <location filename="../frontend/wificonfigdialog.cpp" line="53"/>
-        <source>WLAN ID：</source>
-        <translation>ID WLAN:</translation>
-    </message>
-    <message>
-        <location filename="../frontend/wificonfigdialog.cpp" line="54"/>
-        <source>WLAN Name:</source>
-        <translation>Nama WLAN:</translation>
-    </message>
-    <message>
-        <location filename="../frontend/wificonfigdialog.cpp" line="55"/>
-        <source>Password：</source>
-        <translation>Kata sandi:</translation>
-    </message>
-    <message>
-        <location filename="../frontend/wificonfigdialog.cpp" line="56"/>
-        <source>Cancl</source>
-        <translation>Batal</translation>
-    </message>
-    <message>
-        <location filename="../frontend/wificonfigdialog.cpp" line="57"/>
-        <source>Ok</source>
-        <translation>Konfirmasi</translation>
-    </message>
-</context>
-<context>
     <name>WlanListItem</name>
     <message>
-        <location filename="../frontend/list-items/wlanlistitem.cpp" line="70"/>
+        <location filename="../frontend/list-items/wlanlistitem.cpp" line="70" />
         <source>Not connected</source>
-        <translation>Tidak terhubung</translation>
+        <translation>Tidak tersambung</translation>
     </message>
     <message>
-        <location filename="../frontend/list-items/wlanlistitem.cpp" line="171"/>
-        <location filename="../frontend/list-items/wlanlistitem.cpp" line="195"/>
-        <location filename="../frontend/list-items/wlanlistitem.cpp" line="664"/>
-        <location filename="../frontend/list-items/wlanlistitem.cpp" line="682"/>
-        <location filename="../frontend/list-items/wlanlistitem.cpp" line="691"/>
+        <location filename="../frontend/list-items/wlanlistitem.cpp" line="171" />
+        <location filename="../frontend/list-items/wlanlistitem.cpp" line="195" />
+        <location filename="../frontend/list-items/wlanlistitem.cpp" line="664" />
+        <location filename="../frontend/list-items/wlanlistitem.cpp" line="682" />
+        <location filename="../frontend/list-items/wlanlistitem.cpp" line="691" />
         <source>Disconnect</source>
         <translation>Putuskan</translation>
     </message>
     <message>
-        <location filename="../frontend/list-items/wlanlistitem.cpp" line="173"/>
-        <location filename="../frontend/list-items/wlanlistitem.cpp" line="199"/>
-        <location filename="../frontend/list-items/wlanlistitem.cpp" line="307"/>
-        <location filename="../frontend/list-items/wlanlistitem.cpp" line="673"/>
-        <location filename="../frontend/list-items/wlanlistitem.cpp" line="689"/>
+        <location filename="../frontend/list-items/wlanlistitem.cpp" line="173" />
+        <location filename="../frontend/list-items/wlanlistitem.cpp" line="199" />
+        <location filename="../frontend/list-items/wlanlistitem.cpp" line="307" />
+        <location filename="../frontend/list-items/wlanlistitem.cpp" line="673" />
+        <location filename="../frontend/list-items/wlanlistitem.cpp" line="689" />
         <source>Connect</source>
-        <translation>Koneksi</translation>
+        <translation>Sambungan</translation>
     </message>
     <message>
-        <location filename="../frontend/list-items/wlanlistitem.cpp" line="182"/>
-        <location filename="../frontend/list-items/wlanlistitem.cpp" line="695"/>
+        <location filename="../frontend/list-items/wlanlistitem.cpp" line="182" />
+        <location filename="../frontend/list-items/wlanlistitem.cpp" line="695" />
         <source>Forget</source>
         <translation>Lupakan jaringan ini</translation>
     </message>
     <message>
-        <location filename="../frontend/list-items/wlanlistitem.cpp" line="181"/>
-        <location filename="../frontend/list-items/wlanlistitem.cpp" line="700"/>
+        <location filename="../frontend/list-items/wlanlistitem.cpp" line="181" />
+        <location filename="../frontend/list-items/wlanlistitem.cpp" line="700" />
         <source>Property</source>
         <translation>Properti</translation>
     </message>
     <message>
-        <location filename="../frontend/list-items/wlanlistitem.cpp" line="328"/>
+        <location filename="../frontend/list-items/wlanlistitem.cpp" line="328" />
         <source>Auto Connect</source>
         <translation>Gabung otomatis ke jaringan ini</translation>
     </message>
@@ -1734,153 +1336,86 @@
 <context>
     <name>WlanMoreItem</name>
     <message>
-        <source>More...</source>
-        <translation type="vanished">更多...</translation>
-    </message>
-    <message>
-        <location filename="../frontend/list-items/wlanmoreitem.cpp" line="28"/>
+        <location filename="../frontend/list-items/wlanmoreitem.cpp" line="28" />
         <source>Add Others...</source>
-        <translation>Gabung jaringan lain...</translation>
+        <translation>Gabung ke jaringan lain...</translation>
     </message>
 </context>
 <context>
     <name>WlanPage</name>
     <message>
-        <location filename="../frontend/tab-pages/wlanpage.cpp" line="147"/>
+        <location filename="../frontend/tab-pages/wlanpage.cpp" line="148" />
         <source>WLAN</source>
-        <translation>Jaringan nirkabel</translation>
+        <translation>LAN nirkabel</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/wlanpage.cpp" line="123"/>
-        <location filename="../frontend/tab-pages/wlanpage.cpp" line="596"/>
+        <location filename="../frontend/tab-pages/wlanpage.cpp" line="124" />
+        <location filename="../frontend/tab-pages/wlanpage.cpp" line="597" />
         <source>No wireless network card detected</source>
-        <translation>Tidak mendeteksi kartu jaringan nirkabel</translation>
+        <translation>Kartu jaringan nirkabel tidak terdeteksi</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/wlanpage.cpp" line="149"/>
+        <location filename="../frontend/tab-pages/wlanpage.cpp" line="150" />
         <source>Activated WLAN</source>
         <translation>Jaringan saya</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/wlanpage.cpp" line="160"/>
+        <location filename="../frontend/tab-pages/wlanpage.cpp" line="161" />
         <source>Other WLAN</source>
-        <translation>Jaringan lainnya</translation>
+        <translation>Jaringan lain</translation>
     </message>
     <message>
-        <source>More...</source>
-        <translation type="vanished">更多...</translation>
-    </message>
-    <message>
-        <location filename="../frontend/tab-pages/wlanpage.cpp" line="1184"/>
+        <location filename="../frontend/tab-pages/wlanpage.cpp" line="1232" />
         <source>WLAN Connected Successfully</source>
-        <translation>Jaringan Nirkabel Telah Terhubung</translation>
+        <translation>Jaringan nirkabel tersambung</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/wlanpage.cpp" line="1180"/>
+        <location filename="../frontend/tab-pages/wlanpage.cpp" line="1228" />
         <source>WLAN Disconnected Successfully</source>
-        <translation>Jaringan Nirkabel Telah Diputus</translation>
+        <translation>Jaringan nirkabel terputus</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/wlanpage.cpp" line="1077"/>
+        <location filename="../frontend/tab-pages/wlanpage.cpp" line="1125" />
         <source>The routing end rejects the access of the device</source>
-        <translation>Jaringan menolak permintaan bergabung, koneksi gagal</translation>
+        <translation>Jaringan menolak permintaan sambungan. Sambungan gagal</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/wlanpage.cpp" line="1079"/>
+        <location filename="../frontend/tab-pages/wlanpage.cpp" line="1127" />
         <source>The network access at the routing end is full</source>
-        <translation>Akses jaringan penuh</translation>
+        <translation>Batas jumlah koneksi jaringan telah tercapai</translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/wlanpage.cpp" line="1474"/>
+        <location filename="../frontend/tab-pages/wlanpage.cpp" line="1532" />
         <source>usd set offline mode failed: </source>
-        <translation>Gagal mengatur mode offline: </translation>
+        <translation>Gagal mengatur mode luring: </translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/wlanpage.cpp" line="1986"/>
+        <location filename="../frontend/tab-pages/wlanpage.cpp" line="2052" />
         <source>Connected: </source>
-        <translation>Terhubung: </translation>
+        <translation>Tersambung: </translation>
     </message>
     <message>
-        <location filename="../frontend/tab-pages/wlanpage.cpp" line="1988"/>
+        <location filename="../frontend/tab-pages/wlanpage.cpp" line="2054" />
         <source>Not Connected</source>
-        <translation>Tidak terhubung</translation>
-    </message>
-    <message>
-        <source>(Limited)</source>
-        <translation type="vanished">(网络受限)</translation>
-    </message>
-</context>
-<context>
-    <name>WpaWifiDialog</name>
-    <message>
-        <source>EAP type</source>
-        <translation type="obsolete">EAP方法</translation>
-    </message>
-    <message>
-        <source>Username</source>
-        <translation type="obsolete">用户名</translation>
-    </message>
-    <message>
-        <source>Password</source>
-        <translation type="obsolete">密钥</translation>
-    </message>
-    <message>
-        <source>Ask pwd each query</source>
-        <translation type="obsolete">每次询问密码</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation type="obsolete">取消</translation>
-    </message>
-    <message>
-        <source>Connect</source>
-        <translation type="obsolete">连接</translation>
-    </message>
-    <message>
-        <source>None</source>
-        <translation type="obsolete">无</translation>
-    </message>
-    <message>
-        <source>Choose from file...</source>
-        <translation type="obsolete">从文件选择...</translation>
-    </message>
-    <message>
-        <source>Choose a CA certificate</source>
-        <translation type="obsolete">选择一个CA证书</translation>
-    </message>
-    <message>
-        <source>CA Files (*.pem *.der *.p12 *.crt *.cer *.pfx)</source>
-        <translation type="obsolete">CA 证书 (*.pem *.der *.p12 *.crt *.cer *.pfx)</translation>
-    </message>
-    <message>
-        <source>Identity</source>
-        <translation type="obsolete">匿名身份</translation>
-    </message>
-    <message>
-        <source>Domain</source>
-        <translation type="obsolete">域</translation>
-    </message>
-    <message>
-        <source>no need for CA certificate</source>
-        <translation type="obsolete">不需要CA证书</translation>
+        <translation>Tidak tersambung</translation>
     </message>
 </context>
 <context>
     <name>main</name>
     <message>
-        <location filename="../main.cpp" line="124"/>
+        <location filename="../main.cpp" line="125" />
         <source>kylinnm</source>
         <translation>Alat jaringan</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="128"/>
+        <location filename="../main.cpp" line="129" />
         <source>show kylin-nm wifi page</source>
         <translation>Tampilkan halaman nirkabel</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="129"/>
+        <location filename="../main.cpp" line="130" />
         <source>show kylin-nm lan page</source>
-        <translation>Tampilkan halaman kabel</translation>
+        <translation>Tampilkan halaman berkabel</translation>
     </message>
 </context>
 </TS>

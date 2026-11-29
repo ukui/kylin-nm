@@ -4,763 +4,763 @@
 <context>
     <name>SinglePage</name>
     <message>
-        <location filename="../frontend/single-pages/singlepage.cpp" line="81"/>
+        <location filename="../frontend/single-pages/singlepage.cpp" line="81" />
         <source>Settings</source>
         <translation>ဆက်တင်များ</translation>
     </message>
     <message>
-        <location filename="../frontend/single-pages/singlepage.cpp" line="142"/>
+        <location filename="../frontend/single-pages/singlepage.cpp" line="142" />
         <source>Kylin VPN</source>
-        <translation>VPN ကိရိယာများ</translation>
+        <translation>VPN ကိရိယာ</translation>
     </message>
     <message>
-        <location filename="../frontend/single-pages/singlepage.cpp" line="145"/>
+        <location filename="../frontend/single-pages/singlepage.cpp" line="145" />
         <source>kylin vpn applet desktop message</source>
-        <translation>VPN စနစ်သတ်မှတ်ချက် စားပွဲအပေါ် အကြံပြုချက်</translation>
+        <translation>VPN ဖွဲ့စည်းမှုပုံစံ ဒက်စ်တော့ အကြံပြုချက်</translation>
     </message>
 </context>
 <context>
     <name>VpnAdvancedPage</name>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="827"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="827" />
         <source>MPPE encryption algorithm:</source>
-        <translation>MPPE ချုပ်ဆိုမှု အယောက်အနည်းငယ် -</translation>
+        <translation>MPPE ကုဒ်ဝှက် အယ်လဂိုရီသမ်:</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="828"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="828" />
         <source>Use Stateful encryption</source>
-        <translation>အခြေအနေရှိသော ချုပ်ဆိုမှု အသုံးပြုခြင်း</translation>
+        <translation>အခြေအနေရှိ ကုဒ်ဝှက်ခြင်းကို အသုံးပြုရန်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="829"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="829" />
         <source>Send PPP echo packets</source>
-        <translation>PPP echo packets ပေးပို့ပါ</translation>
+        <translation>PPP echo ပက်ကတ် ပေးပို့မည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="830"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="830" />
         <source>Authentication Mode:</source>
-        <translation>အထောက်အထားပြုနည်းလမ်း -</translation>
+        <translation>စစ်ဆေးအတည်ပြုခြင်း နည်းလမ်း:</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="831"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="831" />
         <source>PAP authentication</source>
-        <translation>PAP အထောက်အထားပြု</translation>
+        <translation>PAP စစ်ဆေးအတည်ပြုခြင်း</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="832"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="832" />
         <source>CHAP authentication</source>
-        <translation>CHAP အထောက်အထား</translation>
+        <translation>CHAP စစ်ဆေးအတည်ပြုခြင်း</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="833"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="833" />
         <source>MSCHAP authentication</source>
-        <translation>MSCHAP အထောက်အထားပြု</translation>
+        <translation>MSCHAP စစ်ဆေးအတည်ပြုခြင်း</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="834"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="834" />
         <source>MSCHAP2 authentication</source>
-        <translation>MSCHAP2 အထောက်အထား</translation>
+        <translation>MSCHAP2 စစ်ဆေးအတည်ပြုခြင်း</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="835"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="835" />
         <source>EAP authentication</source>
-        <translation>EAP အထောက်အထားပြု</translation>
+        <translation>EAP စစ်ဆေးအတည်ပြုခြင်း</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="836"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="836" />
         <source>Compression Mode:</source>
-        <translation>အကျဉ်းချမှုနည်းလမ်း:</translation>
+        <translation>ချုံ့ခြင်း နည်းလမ်း:</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="837"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="837" />
         <source>Allow BSD data compression</source>
-        <translation>BSD အကျဉ်းချခွင့်ပြုမည်</translation>
+        <translation>BSD ချုံ့ခြင်းကို ခွင့်ပြုရန်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="838"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="838" />
         <source>Allow Default data compression</source>
-        <translation>Default အကျဉ်းချခွင့်ပြုမည်</translation>
+        <translation>Default ချုံ့ခြင်းကို ခွင့်ပြုရန်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="839"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="839" />
         <source>Allow TCP header compression</source>
-        <translation>TCP header compression ကို ခွင့်ပြုပါ</translation>
+        <translation>TCP ခေါင်းစီး ချုံ့ခြင်းကို ခွင့်ပြုရန်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="840"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="840" />
         <source>Use protocol field compression negotiation</source>
-        <translation>ပရိုတိုကောလ် ဒိုမိန်း ချုပ်ဆိုမှု အသုံးပြုခြင်း</translation>
+        <translation>ပရိုတိုကော ဖီး(လ်) ချုံ့ခြင်း ညှိနှိုင်းမှုကို အသုံးပြုရန်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="841"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="841" />
         <source>Use Address/Control compression</source>
-        <translation>လိပ်စာ/ထိန်းချုပ်မှု ချုပ်ဆိုမှု အသုံးပြုခြင်း</translation>
+        <translation>လိပ်စာ/ထိန်းချုပ်မှု ချုံ့ခြင်းကို အသုံးပြုရန်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="847"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="847" />
         <source>All Available</source>
-        <translation>မျှမျှတတ</translation>
+        <translation>မည်သည့်အရာမဆို</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="848"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="848" />
         <source>128-bit</source>
         <translation>128 ဘစ်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="849"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="849" />
         <source>40-bit</source>
         <translation>40 ဘစ်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1046"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1046" />
         <source>Use custom gateway port</source>
-        <translation>စိတ်ကြိုက် ဂိတ်ဝေး ဆိုက်ပေါ်တ် ကို အသုံးပြုပါ</translation>
+        <translation>ကိုယ်ပိုင်စိတ်ကြိုက်သတ်မှတ်မည့် ကွန်ရက်တံခါးပေါက် ပေါ့တ်ကို အသုံးပြုရန်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1047"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1047" />
         <source>Use compression</source>
-        <translation>ချုပ်ဆိုမှု အသုံးပြုခြင်း</translation>
+        <translation>ချုံ့ခြင်းကို အသုံးပြုရန်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1048"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1048" />
         <source>Use a TCP connection</source>
-        <translation>TCP ချိတ်ဆက်မှု အသုံးပြုပါ</translation>
+        <translation>TCP ချိတ်ဆက်မှုကို အသုံးပြုရန်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1049"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1049" />
         <source>Set virtual device type</source>
-        <translation>အပ်ပါသောကိရိယာအမျိုးအစားကိုသတ်မှတ်ပါ</translation>
+        <translation>virtual စက်ပစ္စည်း အမျိုးအစားကို သတ်မှတ်ရန်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1050"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1050" />
         <source>Set virtual device name</source>
-        <translation>အပ်စွဲစက်၏ အမည်သတ်မှတ်ခြင်း</translation>
+        <translation>virtual စက်ပစ္စည်း အမည်ကို သတ်မှတ်ရန်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1051"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1051" />
         <source>Limit TCP Maximum Segment Size(MSS)</source>
-        <translation>TCP MSS ကို ကန့်သတ်ပါ</translation>
+        <translation>TCP အများဆုံး အပိုင်း အရွယ်အစား (MSS) ကို ကန့်သတ်ရန်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1052"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1052" />
         <source>Randomize remote hosts</source>
-        <translation>အဝေးရှိ ဟုတ်ပို့စက်ကို ကျပန်းဖြစ်အောင် ပြောင်းလဲခြင်း</translation>
+        <translation>အဝေးထိန်း ဟို့စ်ကို ကျပန်းပြုလုပ်ရန်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1053"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1053" />
         <source>IPv6 tun link</source>
         <translation>IPv6 tun ချိတ်ဆက်မှု</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1054"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1054" />
         <source>Specify ping interval</source>
-        <translation>Ping ကာလကိုသတ်မှတ်ပါ</translation>
+        <translation>Ping ကာလအပိုင်းအခြားကို သတ်မှတ်ရန်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1055"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1055" />
         <source>Specify exit or restart ping</source>
-        <translation>ထွက်ခွာခြင်း သို့မဟုတ် အစမှန်ပြန်ဖွင့်ခြင်းကို Ping ဖြင့်သတ်မှတ်ပါ</translation>
+        <translation>ထွက်ရန် သို့မဟုတ် ပြန်လည်စတင်ရန် Ping ကို သတ်မှတ်ရန်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1056"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1056" />
         <source>Specify max routes</source>
-        <translation>routing table limit သတ်မှတ်ပါ</translation>
+        <translation>လမ်းကြောင်း အများဆုံးကန့်သတ်ချက်ကို သတ်မှတ်ရန်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1057"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1057" />
         <source>Infinite retry on error</source>
-        <translation>မှားယွင်းသည့်အခါ ထပ်တူအကန့်အသတ်မရှိ ပြန်လည်ကြိုးပမ်းမှု</translation>
+        <translation>အမှားဖြစ်ပေါ်သည့်အခါ အကန့်အသတ်မရှိ ထပ်မံကြိုးစားမည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1058"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1058" />
         <source>Use custom key size</source>
-        <translation>စိတ်ကြိုက်သော့အရွယ်အစားကိုအသုံးပြုမည်</translation>
+        <translation>ကိုယ်ပိုင်စိတ်ကြိုက် လျှိူ့ဝှက်သော့ အရွယ်အစားကို အသုံးပြုရန်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1059"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1059" />
         <source>Choose</source>
-        <translation>ရွေးချယ်ပါ</translation>
+        <translation>ရွေးချယ်မည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1062"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1062" />
         <source>Use custom renegotiation interval</source>
-        <translation>စိတ်ကြိုက် ပြန်လည်ဆွေးနွေးမှု ကြားချိန် အသုံးပြုခြင်း</translation>
+        <translation>ကိုယ်ပိုင်စိတ်ကြိုက် ပြန်လည်ညှိနှိုင်းမှု ကြားကာလကို အသုံးပြုရန်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1064"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1064" />
         <source>Use custom tunnel Maximum Transmission Umit(MTU)</source>
-        <translation>စိတ်ကြိုက် tunnel MTU အသုံးပြုပါ</translation>
+        <translation>ကိုယ်ပိုင်စိတ်ကြိုက် ဥမင်လမ်းကြောင်း အများဆုံး ပို့လွှတ်နိုင်သော ယူနစ် (MTU) ကို အသုံးပြုရန်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1066"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1066" />
         <source>Use custom UDP fragment size</source>
-        <translation>စိတ်ကြိုက် UDP ဖြတ်ပိုင်း အရွယ်အစား အသုံးပြုခြင်း</translation>
+        <translation>ကိုယ်ပိုင်စိတ်ကြိုက် UDP အပိုင်းခွဲ အရွယ်အစားကို အသုံးပြုရန်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1068"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1068" />
         <source>Accept authenticated packets from any address (Float)</source>
-        <translation>လိပ်စာတစ်ခုမှ အထောက်အထားပြုထားသော Float ပက်ကတ်များကို လက်ခံခြင်း</translation>
+        <translation>မည်သည့် လိပ်စာမှမဆို (Float) စစ်မှန်ကြောင်း အတည်ပြုပြီးသော ဒေတာပက်ကက်များကို လက်ခံရန်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1070"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1070" />
         <source>Subject Match</source>
-        <translation>အကြောင်းအရာ ကိုက်ညီမှု</translation>
+        <translation>အပြင်အဆင်များ ကိုက်ညီမှု</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1071"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1071" />
         <source>Key File</source>
-        <translation>သော့ဖိုင်</translation>
+        <translation>လျှိူ့ဝှက်သော့ဖိုင်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1072"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1072" />
         <source>Key Direction</source>
-        <translation>သော့ချက် ဦးတည်ချက်</translation>
+        <translation>လျှိူ့ဝှက်သော့ ဦးတည်ချက်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1074"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1074" />
         <source>Server Address</source>
         <translation>ဆာဗာလိပ်စာ</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1075"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1075" />
         <source>Port</source>
-        <translation>Port</translation>
+        <translation>ပို့တ်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1076"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1076" />
         <source>Proxy USername</source>
-        <translation>proxy အသုံးပြုသူအမည်</translation>
+        <translation>ပရောက်စီ အသုံးပြုသူအမည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1077"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1077" />
         <source>Proxy Password</source>
         <translation>ပရောက်စီ စကားဝှက်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1079"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1079" />
         <source>General</source>
-        <translation>အထွေထွေ</translation>
+        <translation>ယေဘုယျ</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1080"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1080" />
         <source>TLS settings</source>
         <translation>TLS ဆက်တင်များ</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1081"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1081" />
         <source>Server Certificate Check</source>
-        <translation>ဆာဗာအသိအမှတ်ပြုမှတ်တမ်းစစ်ဆေးခြင်း</translation>
+        <translation>ဆာဗာ အသိအမှတ်ပြုလက်မှတ် စစ်ဆေးခြင်း</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1083"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1083" />
         <source>Use the previous authentication end (server) certificate</source>
-        <translation>ဆာဗာအသိအမှတ်ပြုမှတ်တမ်းကိုအရင်စစ်ဆေးမည်</translation>
+        <translation>ရှေ့မှ စစ်ဆေးအတည်ပြုသူ (ဆာဗာ) အသိအမှတ်ပြုလက်မှတ်ကို အသုံးပြုရန်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1085"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1085" />
         <source>Verify peer (server) certificate nsCertType specification</source>
-        <translation>ပါဝင်သူ(ဆာဗာ)အသိအမှတ်ပြု စာရွက် nsCertType သတ်မှတ်ချက်</translation>
+        <translation>အချင်းချင်းချိတ်ဆက်သည့်အမှတ် (ဆာဗာ) အသိအမှတ်ပြုလက်မှတ် nsCertType သတ်မှတ်ချက်ကို စစ်ဆေးအတည်ပြုရန်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1086"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1086" />
         <source>Mode</source>
-        <translation>ပုံစံ</translation>
+        <translation>မုဒ်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1087"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1087" />
         <source>Proxies</source>
         <translation>ပရောက်စီ</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1088"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1088" />
         <source>Proxy Type</source>
-        <translation>ပရောက်စီအမျိုးအစား</translation>
+        <translation>ပရောက်စီ အမျိုးအစား</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1089"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1089" />
         <source>Security</source>
-        <translation>လုံခြုံရေး</translation>
+        <translation>လုံခြုံသည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1090"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1090" />
         <source>HMAC Authentication</source>
-        <translation>HMAC အထောက်အထားပြု</translation>
+        <translation>HMAC စစ်ဆေးအတည်ပြုခြင်း</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1100"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1100" />
         <source>Input content</source>
-        <translation>ထည့်သွင်းမှု</translation>
+        <translation>အကြောင်းအရာကို ရိုက်ထည့်ပါ</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1102"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1102" />
         <source>No</source>
         <translation>မဟုတ်ပါ</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1106"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1106" />
         <source>Self-adaption</source>
-        <translation>လိမ်ညာသော</translation>
+        <translation>အလိုက်သင့် ချိန်ညှိခြင်း</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1107"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1107" />
         <source>Automatic</source>
         <translation>အလိုအလျောက်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1112"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1112" />
         <source>Exit</source>
-        <translation>ထွက်ပါ</translation>
+        <translation>ထွက်မည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1113"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1113" />
         <source>Restart</source>
-        <translation>အစမှန်ပြန်ဖွင့်မည်</translation>
+        <translation>ပြန်လည်စတင်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1115"/>
-        <source>Don&apos;t verify certificate identification</source>
-        <translation>အသိအမှတ်ပြုမှတ်တမ်းအမည်ကိုမစစ်ဆေးပါနှင့်</translation>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1115" />
+        <source>Don't verify certificate identification</source>
+        <translation>အသိအမှတ်ပြုလက်မှတ် အမှတ်အသားကို စစ်ဆေးအတည်မပြုပါ</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1116"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1116" />
         <source>Verify the entire subject exactly</source>
-        <translation>အကြောင်းအရာ အပြည့်အစုံကို အတိအကျ စစ်ဆေးပါ</translation>
+        <translation>အပြင်အဆင်များ အားလုံးကို တိကျစွာ စစ်ဆေးအတည်ပြုမည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1117"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1117" />
         <source>Verify name exactly</source>
-        <translation>အမည်ကိုတိကျစွာစစ်ဆေးမည်</translation>
+        <translation>အမည်ကို တိကျစွာ စစ်ဆေးအတည်ပြုမည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1118"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1118" />
         <source>Verify name by prefix</source>
-        <translation>ရှေ့ဆက်စာလုံးဖြင့် အမည် စစ်ဆေးခြင်း</translation>
+        <translation>ရှေ့ဆက်ဖြင့် အမည်ကို စစ်ဆေးအတည်ပြုမည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1120"/>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1123"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1120" />
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1123" />
         <source>Server</source>
         <translation>ဆာဗာ</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1121"/>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1124"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1121" />
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1124" />
         <source>Client</source>
-        <translation>ဖော်သည်</translation>
+        <translation>အသုံးပြုသူ ပရိုဂရမ်စက်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1126"/>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1130"/>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1139"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1126" />
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1130" />
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1139" />
         <source>None</source>
-        <translation>မရှိပါ</translation>
+        <translation>မရှိ</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1127"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1127" />
         <source>TLS-Certification</source>
-        <translation>TLS-အထောက်အထား</translation>
+        <translation>TLS-စစ်ဆေးအတည်ပြုခြင်း</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1128"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1128" />
         <source>TLS-Encryption</source>
-        <translation>TLS-ကုဒ်ဝှက်မှု</translation>
+        <translation>TLS-ကုဒ်ဝှက်ခြင်း</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1134"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1134" />
         <source>Not Required</source>
         <translation>မလိုအပ်ပါ</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1138"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1138" />
         <source>Default</source>
-        <translation>မူလ သတ်မှတ်ချက်များ</translation>
+        <translation>မူရင်း</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1216"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1216" />
         <source>Options:</source>
-        <translation>ရွေးစရာများ -</translation>
+        <translation>ရွေးချယ်စရာများ:</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1219"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1219" />
         <source>Request an inner IP address</source>
-        <translation>အတွင်းရှိ IP လိပ်စာ တောင်းဆိုခြင်း</translation>
+        <translation>အတွင်းပိုင်း IP လိပ်စာကို တောင်းဆိုမည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1220"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1220" />
         <source>Enforce UDP encapsulation</source>
-        <translation>UDP ကိုအဓိကဖြစ်စေမည်</translation>
+        <translation>UDP ထုပ်ပိုးမှုကို အတင်းအကျပ် ပြုလုပ်မည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1221"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1221" />
         <source>Use IP compression</source>
-        <translation>IP အကျဉ်းချုပ် အသုံးပြုပါ</translation>
+        <translation>IP ချုံ့ခြင်းကို အသုံးပြုမည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1222"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1222" />
         <source>Enable custom password suggestions</source>
-        <translation>စိတ်ကြိုက် စကားဝှက် အကြံပြုချက်များ ဖွင့်ထားပါ</translation>
+        <translation>ကိုယ်ပိုင်စိတ်ကြိုက် စကားဝှက် အကြံပြုချက်ကို ဖွင့်မည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1382"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1382" />
         <source>Choose a private key</source>
-        <translation>သီးသန့်သော့ကို ရွေးချယ်ပါ</translation>
+        <translation>သီးသန့် လျှိူ့ဝှက်သော့ကို ရွေးချယ်မည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1384"/>
+        <location filename="../frontend/vpndetails/vpnadvancedpage.cpp" line="1384" />
         <source>Key Files (*.key *.pem *.der *.p12 *.pfx)</source>
-        <translation>သီးသန့်သော့ဖိုင်များ (*.key *.pem *.der *.p12 *.pfx)</translation>
+        <translation>သီးသန့် လျှိူ့ဝှက်သော့ဖိုင် (*.key *.pem *.der *.p12 *.pfx)</translation>
     </message>
 </context>
 <context>
     <name>VpnConfigPage</name>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="331"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="331" />
         <source>Type</source>
         <translation>အမျိုးအစား</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="332"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="332" />
         <source>Name</source>
         <translation>အမည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="333"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="333" />
         <source>Static Key</source>
-        <translation>တည်ငြိမ်သော သော့</translation>
+        <translation>တည်ငြိမ် လျှိူ့ဝှက်သော့</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="334"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="334" />
         <source>Local IP</source>
-        <translation>စက်၏ IP လိပ်စာ</translation>
+        <translation>ဒေသတွင်း IP လိပ်စာ</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="335"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="335" />
         <source>Remote IP</source>
-        <translation>အဝေးထိန်း IP လိပ်စာ</translation>
+        <translation>အဝေး IP လိပ်စာ</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="336"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="336" />
         <source>PIN Code</source>
         <translation>PIN ကုဒ်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="337"/>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="849"/>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="856"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="337" />
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="849" />
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="856" />
         <source>Password</source>
         <translation>စကားဝှက်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="338"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="338" />
         <source>NT Domain</source>
         <translation>NT ဒိုမိန်း</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="340"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="340" />
         <source>Server Address</source>
-        <translation>ဆာဗာ လိပ်စာ</translation>
+        <translation>ဆာဗာလိပ်စာ</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="341"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="341" />
         <source>Authentication Mode</source>
-        <translation>အထောက်အထား နည်းလမ်း</translation>
+        <translation>စစ်ဆေးအတည်ပြုခြင်း နည်းလမ်း</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="342"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="342" />
         <source>CA Certificate</source>
-        <translation>CA အသိအမှတ်ပြုမှတ်တမ်း</translation>
+        <translation>CA အသိအမှတ်ပြုလက်မှတ်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="343"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="343" />
         <source>User Certificate</source>
-        <translation>အသုံးပြုသူအသိအမှတ်ပြုမှတ်တမ်း</translation>
+        <translation>အသုံးပြုသူ အသိအမှတ်ပြုလက်မှတ်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="344"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="344" />
         <source>Key Direction</source>
-        <translation>သော့ချက် ဦးတည်ချက်</translation>
+        <translation>လျှိူ့ဝှက်သော့ ဦးတည်ချက်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="345"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="345" />
         <source>Private Key</source>
-        <translation>သီးသန့်သော့</translation>
+        <translation>သီးသန့် လျှိူ့ဝှက်သော့</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="346"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="346" />
         <source>Private Key Password</source>
-        <translation>ပုဂ္ဂလိကသော့ စကားဝှက်</translation>
+        <translation>သီးသန့် လျှိူ့ဝှက်သော့ စကားဝှက်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="347"/>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="349"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="347" />
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="349" />
         <source>Password Options</source>
-        <translation>စကားဝှက်ရွေးချယ်စရာများ</translation>
+        <translation>စကားဝှက် ရွေးချယ်စရာများ</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="348"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="348" />
         <source>Username</source>
         <translation>အသုံးပြုသူအမည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="352"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="352" />
         <source>Notice:
-If key direction is used, it must be opposite to the VPN side used. If &apos;1&apos; is used, the connection must use &apos;0&apos;. If you are not sure which value to use, please contact your system administrator.</source>
-        <translation>သတိပေးချက် -
-သော့ညွှန်းချက်ကို အသုံးပြုပါက ၎င်းသည် အသုံးပြုသည့် VPN အဆုံးနှင့် ဆန့်ကျင်ဘက်ဖြစ်ရပါမည်။ &quot;1&quot; ကို အသုံးပြုပါက ချိတ်ဆက်မှုတွင် &quot;0&quot; ကို အသုံးပြုရပါမည်။ မည်သည့်တန်ဖိုးကို အသုံးပြုရမည်မသိပါက သင့်စနစ်အုပ်ချုပ်သူကို ဆက်သွယ်ပါ။</translation>
+If key direction is used, it must be opposite to the VPN side used. If '1' is used, the connection must use '0'. If you are not sure which value to use, please contact your system administrator.</source>
+        <translation>သတိပြုရန်: 
+အကယ်၍ လျှိူ့ဝှက်သော့ ဦးတည်ချက်ကို အသုံးပြုပါက၊ ၎င်းသည် အသုံးပြုထားသော VPN ဘက်ခြမ်းနှင့် ဆန့်ကျင်ဘက် ဖြစ်ရပါမည်။ အကယ်၍ "1" ကို အသုံးပြုပါက၊ ချိတ်ဆက်မှုသည် "0" ကို အသုံးပြုရပါမည်။ မည်သည့်တန်ဖိုးကို အသုံးပြုရမည်ကို မသေချာပါက ကျေးဇူးပြု၍ သင့်စနစ် စီမံခန့်ခွဲသူထံ ဆက်သွယ်ပါ။</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="359"/>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="360"/>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="361"/>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="362"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="359" />
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="360" />
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="361" />
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="362" />
         <source>Choose</source>
-        <translation>ရွေးချယ်ပါ</translation>
+        <translation>ရွေးချယ်မည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="369"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="369" />
         <source>None</source>
-        <translation>ဘာမျှမရှိပါ</translation>
+        <translation>မရှိ</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="373"/>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="379"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="373" />
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="379" />
         <source>Save password only for this user</source>
-        <translation>လက်ရှိအသုံးပြုသူအတွက်သာ စကားဝှက်ကိုသိမ်းဆည်းမည်</translation>
+        <translation>လက်ရှိ အသုံးပြုသူအတွက်သာ စကားဝှက်ကို သိမ်းဆည်းမည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="374"/>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="380"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="374" />
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="380" />
         <source>Save password for all users</source>
-        <translation>အသုံးပြုသူအားလုံးအတွက် စကားဝှက်ကိုသိမ်းဆည်းမည်</translation>
+        <translation>အသုံးပြုသူ အားလုံးအတွက် စကားဝှက်ကို သိမ်းဆည်းမည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="375"/>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="381"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="375" />
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="381" />
         <source>Ask password every time</source>
-        <translation>အချိန်တိုင်း မေးမြန်းခြင်း</translation>
+        <translation>အကြိမ်တိုင်း မေးမြန်းမည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="376"/>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="382"/>
-        <source>Don&apos;t require a password</source>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="376" />
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="382" />
+        <source>Don't require a password</source>
         <translation>စကားဝှက် မလိုအပ်ပါ</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="385"/>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="386"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="385" />
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="386" />
         <source>Required</source>
-        <translation>လိုအပ်သည်</translation>
+        <translation>မဖြစ်မနေ ဖြည့်ရမည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="854"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="854" />
         <source>Certificate(TLS)</source>
-        <translation>အသိအမှတ်ပြုမှတ်တမ်း (TLS)</translation>
+        <translation>အသိအမှတ်ပြုလက်မှတ် (TLS)</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="855"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="855" />
         <source>Static key</source>
-        <translation>တည်ငြိမ်သော သော့ချက်</translation>
+        <translation>တည်ငြိမ် လျှိူ့ဝှက်သော့</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="857"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="857" />
         <source>Password and certificate(TLS)</source>
         <translation>စကားဝှက်နှင့် အသိအမှတ်ပြုလက်မှတ် (TLS)</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="866"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="866" />
         <source>Certificate/Private key</source>
-        <translation>အသိအမှတ်ပြုစာရွက်/သီးသန့်သော့</translation>
+        <translation>အသိအမှတ်ပြုလက်မှတ်/သီးသန့် လျှိူ့ဝှက်သော့</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="867"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="867" />
         <source>Certificate/ssh-agent</source>
-        <translation>အသိအမှတ်ပြု/ssh-agent</translation>
+        <translation>အသိအမှတ်ပြုလက်မှတ်/ ssh-agent</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="868"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="868" />
         <source>Smart card</source>
-        <translation>စမတ်ကဒ်</translation>
+        <translation>စမတ်ကတ်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="923"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="923" />
         <source>Choose a private key</source>
-        <translation>သီးသန့်သော့ကို ရွေးချယ်ပါ</translation>
+        <translation>သီးသန့် လျှိူ့ဝှက်သော့ကို ရွေးချယ်မည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="925"/>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="964"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="925" />
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="964" />
         <source>Key Files (*.key *.pem *.der *.p12 *.pfx)</source>
-        <translation>ပုဂ္ဂလိကသော့ ဖိုင်များ (*.key *.pem *.der *.p12 *.pfx)</translation>
+        <translation>သီးသန့် လျှိူ့ဝှက်သော့ဖိုင် (*.key *.pem *.der *.p12 *.pfx)</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="936"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="936" />
         <source>Choose a CA certificate</source>
-        <translation>CA အသိအမှတ်ပြု လက်မှတ် ရွေးချယ်ပါ</translation>
+        <translation>CA အသိအမှတ်ပြုလက်မှတ်ကို ရွေးချယ်ပါ</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="938"/>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="951"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="938" />
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="951" />
         <source>CA Files (*.pem *.der *.p12 *.crt *.cer *.pfx)</source>
-        <translation>CA ဖိုင်များ (*.pem *.der *.p12 *.crt *.cer *.pfx)</translation>
+        <translation>CA ဖိုင် (*.pem *.der *.p12 *.crt *.cer *.pfx)</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="949"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="949" />
         <source>Choose a User certificate</source>
-        <translation>အသုံးပြုသူ အသိအမှတ်ပြုစာရွက် ရွေးချယ်ပါ</translation>
+        <translation>အသုံးပြုသူ အသိအမှတ်ပြုလက်မှတ်ကို ရွေးချယ်ပါ</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="962"/>
+        <location filename="../frontend/vpndetails/vpnconfigpage.cpp" line="962" />
         <source>Choose a Static key</source>
-        <translation>တည်ငြိမ်သော သော့ချက် ရွေးချယ်ပါ</translation>
+        <translation>တည်ငြိမ် လျှိူ့ဝှက်သော့ကို ရွေးချယ်ပါ</translation>
     </message>
 </context>
 <context>
     <name>VpnDetail</name>
     <message>
-        <location filename="../frontend/vpndetails/vpndetail.cpp" line="80"/>
-        <location filename="../frontend/vpndetails/vpndetail.cpp" line="164"/>
+        <location filename="../frontend/vpndetails/vpndetail.cpp" line="80" />
+        <location filename="../frontend/vpndetails/vpndetail.cpp" line="164" />
         <source>VPN</source>
         <translation>VPN</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpndetail.cpp" line="165"/>
+        <location filename="../frontend/vpndetails/vpndetail.cpp" line="165" />
         <source>IPv4</source>
         <translation>IPv4</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpndetail.cpp" line="167"/>
-        <location filename="../frontend/vpndetails/vpndetail.cpp" line="244"/>
+        <location filename="../frontend/vpndetails/vpndetail.cpp" line="167" />
+        <location filename="../frontend/vpndetails/vpndetail.cpp" line="244" />
         <source>IPv6</source>
         <translation>IPv6</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpndetail.cpp" line="172"/>
+        <location filename="../frontend/vpndetails/vpndetail.cpp" line="172" />
         <source>Advanced</source>
         <translation>အဆင့်မြင့်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpndetail.cpp" line="177"/>
+        <location filename="../frontend/vpndetails/vpndetail.cpp" line="177" />
         <source>Auto Connection</source>
-        <translation>အလိုအလျောက်ချိတ်ဆက်မည်</translation>
+        <translation>အလိုအလျောက် ချိတ်ဆက်မည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpndetail.cpp" line="178"/>
+        <location filename="../frontend/vpndetails/vpndetail.cpp" line="178" />
         <source>Cancel</source>
         <translation>ပယ်ဖျက်မည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpndetail.cpp" line="179"/>
+        <location filename="../frontend/vpndetails/vpndetail.cpp" line="179" />
         <source>Confirm</source>
-        <translation>အတည်ပြုပါ</translation>
+        <translation>အတည်ပြုမည်</translation>
     </message>
 </context>
 <context>
     <name>VpnIpv4Page</name>
     <message>
-        <location filename="../frontend/vpndetails/vpnipv4page.cpp" line="170"/>
+        <location filename="../frontend/vpndetails/vpnipv4page.cpp" line="170" />
         <source>IPv4 Config</source>
-        <translation>IPv4 ဆက်တင်</translation>
+        <translation>IPv4 ဖွဲ့စည်းမှု</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnipv4page.cpp" line="171"/>
+        <location filename="../frontend/vpndetails/vpnipv4page.cpp" line="171" />
         <source>Address</source>
         <translation>လိပ်စာ</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnipv4page.cpp" line="172"/>
+        <location filename="../frontend/vpndetails/vpnipv4page.cpp" line="172" />
         <source>Netmask</source>
-        <translation>subnet mask</translation>
+        <translation>ဆပ်နက်မတ်စ်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnipv4page.cpp" line="173"/>
+        <location filename="../frontend/vpndetails/vpnipv4page.cpp" line="173" />
         <source>Default Gateway</source>
-        <translation>မူလအသုံးပြုသည့် ဂိတ်ဝေး</translation>
+        <translation>မူရင်း ကွန်ရက်တံခါးပေါက်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnipv4page.cpp" line="174"/>
+        <location filename="../frontend/vpndetails/vpnipv4page.cpp" line="174" />
         <source>DNS Server</source>
-        <translation>DNS ဆာဗာများ</translation>
+        <translation>DNS ဆာဗာ</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnipv4page.cpp" line="175"/>
+        <location filename="../frontend/vpndetails/vpnipv4page.cpp" line="175" />
         <source>Search Domain</source>
-        <translation>ရှာဖွေရန် ဒိုမိန်း</translation>
+        <translation>ရှာဖွေမှု ဒိုမိန်း</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnipv4page.cpp" line="176"/>
+        <location filename="../frontend/vpndetails/vpnipv4page.cpp" line="176" />
         <source>DHCP Client ID</source>
-        <translation>DHCP ဖော်သည်အိုင်ဒီ</translation>
+        <translation>DHCP အသုံးပြုသူ ပရိုဂရမ်စက် ID</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnipv4page.cpp" line="178"/>
+        <location filename="../frontend/vpndetails/vpnipv4page.cpp" line="178" />
         <source>Auto(DHCP)</source>
         <translation>အလိုအလျောက် (DHCP)</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnipv4page.cpp" line="179"/>
+        <location filename="../frontend/vpndetails/vpnipv4page.cpp" line="179" />
         <source>Manual</source>
-        <translation>ကိုယ်တိုင်လုပ်ဆောင်ခြင်း</translation>
+        <translation>လက်ဖြင့်</translation>
     </message>
 </context>
 <context>
     <name>VpnIpv6Page</name>
     <message>
-        <location filename="../frontend/vpndetails/vpnipv6page.cpp" line="159"/>
+        <location filename="../frontend/vpndetails/vpnipv6page.cpp" line="159" />
         <source>IPv6 Config</source>
-        <translation>IPv6 စနစ်သတ်မှတ်ချက်</translation>
+        <translation>IPv6 ဖွဲ့စည်းမှု</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnipv6page.cpp" line="160"/>
+        <location filename="../frontend/vpndetails/vpnipv6page.cpp" line="160" />
         <source>Address</source>
         <translation>လိပ်စာ</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnipv6page.cpp" line="161"/>
+        <location filename="../frontend/vpndetails/vpnipv6page.cpp" line="161" />
         <source>Netmask</source>
-        <translation>subnet mask</translation>
+        <translation>ဆပ်နက်မတ်စ်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnipv6page.cpp" line="162"/>
+        <location filename="../frontend/vpndetails/vpnipv6page.cpp" line="162" />
         <source>Default Gateway</source>
-        <translation>မူလပုံစံဂိတ်စ်ဝိုင်း</translation>
+        <translation>မူရင်း ကွန်ရက်တံခါးပေါက်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnipv6page.cpp" line="163"/>
+        <location filename="../frontend/vpndetails/vpnipv6page.cpp" line="163" />
         <source>DNS Server</source>
         <translation>DNS ဆာဗာ</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnipv6page.cpp" line="164"/>
+        <location filename="../frontend/vpndetails/vpnipv6page.cpp" line="164" />
         <source>Search Domain</source>
-        <translation>ရှာဖွေရန် ဒိုမိန်း</translation>
+        <translation>ရှာဖွေမှု ဒိုမိန်း</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnipv6page.cpp" line="166"/>
+        <location filename="../frontend/vpndetails/vpnipv6page.cpp" line="166" />
         <source>Auto(DHCP)</source>
         <translation>အလိုအလျောက် (DHCP)</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnipv6page.cpp" line="167"/>
+        <location filename="../frontend/vpndetails/vpnipv6page.cpp" line="167" />
         <source>Manual</source>
-        <translation>ကိုယ်တိုင်လုပ်ဆောင်မည်</translation>
+        <translation>လက်ဖြင့်</translation>
     </message>
 </context>
 <context>
     <name>VpnListItem</name>
     <message>
-        <location filename="../frontend/list-items/vpnlistitem.cpp" line="65"/>
+        <location filename="../frontend/list-items/vpnlistitem.cpp" line="65" />
         <source>Not connected</source>
-        <translation>မဆက်သွယ်ပါ</translation>
+        <translation>ချိတ်ဆက်မထားပါ</translation>
     </message>
     <message>
-        <location filename="../frontend/list-items/vpnlistitem.cpp" line="150"/>
-        <location filename="../frontend/list-items/vpnlistitem.cpp" line="165"/>
+        <location filename="../frontend/list-items/vpnlistitem.cpp" line="150" />
+        <location filename="../frontend/list-items/vpnlistitem.cpp" line="165" />
         <source>Disconnect</source>
-        <translation>ချိတ်ဆက်မှုဖြတ်တောက်မည်</translation>
+        <translation>ချိတ်ဆက်မှု ဖြတ်တောက်မည်</translation>
     </message>
     <message>
-        <location filename="../frontend/list-items/vpnlistitem.cpp" line="152"/>
-        <location filename="../frontend/list-items/vpnlistitem.cpp" line="163"/>
+        <location filename="../frontend/list-items/vpnlistitem.cpp" line="152" />
+        <location filename="../frontend/list-items/vpnlistitem.cpp" line="163" />
         <source>Connect</source>
         <translation>ချိတ်ဆက်မည်</translation>
     </message>
@@ -768,78 +768,71 @@ If key direction is used, it must be opposite to the VPN side used. If &apos;1&a
 <context>
     <name>VpnPage</name>
     <message>
-        <location filename="../frontend/single-pages/vpnpage.cpp" line="273"/>
+        <location filename="../frontend/single-pages/vpnpage.cpp" line="273" />
         <source>VPN</source>
         <translation>VPN</translation>
     </message>
     <message>
-        <location filename="../frontend/single-pages/vpnpage.cpp" line="282"/>
+        <location filename="../frontend/single-pages/vpnpage.cpp" line="282" />
         <source>VPN Settings</source>
-        <translation>VPN ဆက်တင်များအများအပြား</translation>
+        <translation>နောက်ထပ် VPN ဆက်တင်များ</translation>
     </message>
     <message>
-        <location filename="../frontend/single-pages/vpnpage.cpp" line="289"/>
+        <location filename="../frontend/single-pages/vpnpage.cpp" line="289" />
         <source>No VPN configuration available</source>
-        <translation>VPN ပုံစံများ မရရှိနိုင်ပါ</translation>
+        <translation>ရနိုင်သော VPN ဖွဲ့စည်းမှုပုံစံ မရှိပါ</translation>
     </message>
 </context>
 <context>
     <name>vpnAddPage</name>
     <message>
-        <location filename="../frontend/vpndetails/vpnaddpage.cpp" line="58"/>
+        <location filename="../frontend/vpndetails/vpnaddpage.cpp" line="58" />
         <source>create VPN</source>
-        <translation>VPN 作成</translation>
+        <translation>VPN ဖန်တီးမည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnaddpage.cpp" line="92"/>
+        <location filename="../frontend/vpndetails/vpnaddpage.cpp" line="92" />
         <source>VPN Type</source>
         <translation>VPN အမျိုးအစား</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnaddpage.cpp" line="120"/>
+        <location filename="../frontend/vpndetails/vpnaddpage.cpp" line="120" />
         <source>VPN Name</source>
         <translation>VPN အမည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnaddpage.cpp" line="126"/>
-        <location filename="../frontend/vpndetails/vpnaddpage.cpp" line="147"/>
+        <location filename="../frontend/vpndetails/vpnaddpage.cpp" line="126" />
+        <location filename="../frontend/vpndetails/vpnaddpage.cpp" line="147" />
         <source>Required</source>
-        <translation>လိုအပ်သည်</translation>
+        <translation>မဖြစ်မနေ ဖြည့်ရမည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnaddpage.cpp" line="142"/>
+        <location filename="../frontend/vpndetails/vpnaddpage.cpp" line="142" />
         <source>VPN Server</source>
         <translation>ဆာဗာလိပ်စာ</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnaddpage.cpp" line="168"/>
+        <location filename="../frontend/vpndetails/vpnaddpage.cpp" line="168" />
         <source>Auto Connection</source>
-        <translation>အလိုအလျောက် ချိတ်ဆက်မှု</translation>
+        <translation>အလိုအလျောက် ချိတ်ဆက်မည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnaddpage.cpp" line="170"/>
+        <location filename="../frontend/vpndetails/vpnaddpage.cpp" line="170" />
         <source>Confirm</source>
-        <translation>အတည်ပြုပါ</translation>
+        <translation>အတည်ပြုမည်</translation>
     </message>
     <message>
-        <location filename="../frontend/vpndetails/vpnaddpage.cpp" line="172"/>
+        <location filename="../frontend/vpndetails/vpnaddpage.cpp" line="172" />
         <source>Cancel</source>
         <translation>ပယ်ဖျက်မည်</translation>
     </message>
 </context>
 <context>
-    <name>vpnConfigPage</name>
-    <message>
-        <source>VPN Type</source>
-        <translation type="vanished">VPN类型</translation>
-    </message>
-</context>
-<context>
     <name>vpnObject</name>
     <message>
-        <location filename="../frontend/vpnobject.cpp" line="59"/>
+        <location filename="../frontend/vpnobject.cpp" line="59" />
         <source>VPN Tool</source>
-        <translation>VPN ကိရိယာများ</translation>
+        <translation>VPN ကိရိယာ</translation>
     </message>
 </context>
 </TS>

@@ -2,5 +2,11 @@
     <qresource prefix="/">
         <file>translations/kylin-vpn_zh_CN.qm</file>
         <file>translations/kylin-vpn_bo_CN.qm</file>
-    </qresource>
+            <file>translations/kylin-vpn_id.qm</file>
+        <file>translations/kylin-vpn_lo.qm</file>
+        <file>translations/kylin-vpn_my.qm</file>
+        <file>translations/kylin-vpn_ar.qm</file>
+        <file>translations/kylin-vpn_khb_CN.qm</file>
+        <file>translations/kylin-vpn_ko_KP.qm</file>
+</qresource>
 </RCC>

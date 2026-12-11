@@ -20,6 +20,7 @@
 #include "vpnlistitem.h"
 #include "kylinconnectitem.h"
 
+#include <QByteArray>
 #include <QDebug>
 
 #define LOG_FLAG "[VpnListItem]"
@@ -30,8 +31,8 @@ VpnListItem::VpnListItem(const KyConnectItem *vpnConnectItem, QWidget *parent):L
     m_deviceResource = new KyNetworkDeviceResourse(this);
 
     connectItemCopy(vpnConnectItem);
-    char *envStr = getenv("LANGUAGE");
-    if (strcmp(envStr, "ug_CN") == 0 || strcmp(envStr, "kk_KZ") == 0 || strcmp(envStr, "ky_KG") == 0) {
+    const QByteArray language = qgetenv("LANGUAGE");
+    if (language == "ug_CN" || language == "kk_KZ" || language == "ky_KG") {
         this->setFixedWidth(390);
     }
 

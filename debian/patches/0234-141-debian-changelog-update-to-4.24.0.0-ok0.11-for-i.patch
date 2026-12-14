@@ -1,0 +1,35 @@
+From: =?utf-8?b?6YKT5omY?= <dengtuo@kylinos.cn>
+Date: Mon, 14 Dec 2026 02:01:51 +0000
+Subject: !141 debian/changelog: update to 4.24.0.0-ok0.11 for issue#IKWO0N
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Merge pull request !141 from 张攀/fix/IKWO0N
+---
+ src-vpn/frontend/list-items/vpnlistitem.cpp | 5 +++--
+ 1 file changed, 3 insertions(+), 2 deletions(-)
+
+diff --git a/src-vpn/frontend/list-items/vpnlistitem.cpp b/src-vpn/frontend/list-items/vpnlistitem.cpp
+index 87a9d54..a1c9c5d 100644
+--- a/src-vpn/frontend/list-items/vpnlistitem.cpp
++++ b/src-vpn/frontend/list-items/vpnlistitem.cpp
+@@ -20,6 +20,7 @@
+ #include "vpnlistitem.h"
+ #include "kylinconnectitem.h"
+ 
++#include <QByteArray>
+ #include <QDebug>
+ 
+ #define LOG_FLAG "[VpnListItem]"
+@@ -30,8 +31,8 @@ VpnListItem::VpnListItem(const KyConnectItem *vpnConnectItem, QWidget *parent):L
+     m_deviceResource = new KyNetworkDeviceResourse(this);
+ 
+     connectItemCopy(vpnConnectItem);
+-    char *envStr = getenv("LANGUAGE");
+-    if (strcmp(envStr, "ug_CN") == 0 || strcmp(envStr, "kk_KZ") == 0 || strcmp(envStr, "ky_KG") == 0) {
++    const QByteArray language = qgetenv("LANGUAGE");
++    if (language == "ug_CN" || language == "kk_KZ" || language == "ky_KG") {
+         this->setFixedWidth(390);
+     }
+ 

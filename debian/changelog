@@ -1,3 +1,12 @@
+kylin-nm (4.24.0.0-ok0.11) huanghe; urgency=medium
+
+  * BUG: IKWO0N 修复自带麒麟VPN启动即 SIGSEGV 导致登录后连续崩溃 12 次的问题
+  * 需求: 无
+  * 其他改动说明: 无
+  * 其他改动影响域: 无
+
+ -- zhangpan <zhangpan@kylinos.cn>  Fri, 11 Dec 2026 17:23:35 +0800
+
 kylin-nm (4.24.0.0-ok0.10) huanghe; urgency=medium
 
    * BUG: IKUOF6 更新过程中打开托盘网络面板，导致 kylin-nm 配置失败、系统更新中断
